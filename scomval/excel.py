@@ -870,7 +870,7 @@ def build_dcf(bk: Book, res: dict):
     line("dcf.ev", "Kenya enterprise value", f"=C{d['dcf.sum_pv']}+C{d['dcf.pv_tv']}", bold=True, chk=kd["ev"], nm="KenyaEV", fill=KEY_FILL)
     line("dcf.tv_share", "Terminal value share of EV", f"=C{d['dcf.pv_tv']}/KenyaEV", PCT, chk=kd["tv_share_of_ev"])
     line("dcf.exit_mult", "Implied exit EV/EBITDA (TV / FY31 EBITDA)", f"=C{d['dcf.tv']}/{F}G{fr['ebitda']}", MULT, chk=kd["implied_exit_ev_ebitda"],
-         note="Sanity check against peer EV/EBITDA of 5.0x-7.1x")
+         note="Sanity check against peer trailing EV/EBITDA of 5.02x-7.05x")
     r += 1
     section(ws, r, "Sum-of-the-parts bridge to equity value"); r += 1
     line("bridge.kenya_ev", "Kenya enterprise value", "=KenyaEV", chk=br["kenya_ev"])
@@ -879,7 +879,7 @@ def build_dcf(bk: Book, res: dict):
     line("bridge.eth_ev", "Ethiopia enterprise value (100%, active scenario)", "=EthEV", chk=br["ethiopia_ev_100"])
     line("bridge.eth_nd", "less Ethiopia & holdco net debt", "=-EthND", chk=-br["ethiopia_net_debt"])
     line("bridge.eth_eq", "Ethiopia equity value, 100% (floored at zero)", "=EthEq100", chk=br["ethiopia_equity_100"],
-         note="Limited liability: STE's bank debt is not guaranteed by Safaricom")
+         note="Limited liability. Disclosed parental guarantees cover STE's network vendors (AR note 32 xi), not its bank debt")
     line("bridge.eth_nci", "less non-controlling interests (45.91%)", "=-EthNCI", chk=-br["ethiopia_nci"])
     line("bridge.eth_scom", "Safaricom's share of Ethiopia", "=EthScom", bold=True, chk=br["ethiopia_scom_share"])
     line("bridge.assoc", "plus associates & joint venture (book)", "=Assoc", chk=br["associates"])

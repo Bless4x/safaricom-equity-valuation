@@ -218,7 +218,7 @@ def assumption_rows(inp: dict | None = None) -> list[dict]:
          "Same build as Kenya but with Ethiopia's 11.66% CRP and a beta of 1.0 (start-up, loss-making, all-equity). About 22%."),
         ("Ethiopia (base scenario)", "Safaricom ownership", pct(i["eth_ownership"], 2),
          "Effective interest in Safaricom Ethiopia at 30 Sep 2026 (s17 p.27). The other 45.91% is non-controlling interest. "
-         "Ethiopia's equity value is floored at zero: Safaricom has limited liability for STE's bank debt."),
+         "Ethiopia's equity value is floored at zero (limited liability): the parental guarantees Safaricom discloses cover STE's network vendors (AR note 32 xi), not its bank debt."),
         ("Ethiopia (base scenario)", "Ethiopia D&A (excl. IAS 29), KES m", f"{i['eth_da']:,.0f} a year",
          "FY26 Ethiopia D&A of 22.4bn less 7.4bn IAS 29 unwinding. Used only for the P&L/EPS forecast, not the DCF."),
         # Group P&L for EPS / DDM / P/E

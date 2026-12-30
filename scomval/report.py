@@ -6,6 +6,7 @@ so the note cannot drift from the model.
 from __future__ import annotations
 
 import time
+from datetime import datetime
 from pathlib import Path
 
 from docx import Document
@@ -143,6 +144,11 @@ def build(res: dict, path: Path, charts: dict) -> Path:
     tp, price, up = br["target_price"], br["share_price"], br["upside"]
     rating = br["rating"]
     fy26 = fin["years"]["FY2026"]["income_statement"]
+    # what 1pp on WACC does to the target at base terminal growth (rows are WACC -2pp..+2pp)
+    wg = sens["wacc_x_g"]
+    wacc_move = f"KES {wg[2][2] - wg[3][2]:.1f}-{wg[1][2] - wg[2][2]:.1f}"
+    peer_ev = [p["ev_ebitda"] for p in data.peers()]
+    tv_midyear_gain = kd["pv_terminal_value"] * ((1 + w["wacc"]) ** 0.5 - 1) / br["shares_m"]
 
     doc = Document()
     props = doc.core_properties
@@ -151,6 +157,7 @@ def build(res: dict, path: Path, charts: dict) -> Path:
     props.title = "Safaricom PLC (NSE: SCOM) - Initiation of coverage"
     props.subject = "Independent student equity research. Not investment advice."
     props.comments = ""
+    props.created = props.modified = datetime(2026, 12, 30)
     sec = doc.sections[0]
     sec.page_height, sec.page_width = Cm(29.7), Cm(21.0)
     sec.left_margin = sec.right_margin = Cm(1.9)
@@ -270,7 +277,8 @@ def build(res: dict, path: Path, charts: dict) -> Path:
             ["Net debt incl. leases"] + [bn(ndebt(y)) for y in cols] + ["", "", ""],
             ["Net debt / EBITDA (x)"] + [f"{ndebt(y) / a(y, 'ebitda'):.2f}" for y in cols] + ["", "", ""]]
     _table(doc, rows, [4.6, 2.1, 2.1, 2.1, 2.1, 2.1, 2.1], size=8.5)
-    _p(doc, "Actuals as reported (IFRS; FY24-FY25 include IAS 29 hyperinflation accounting for Ethiopia). Forecasts exclude IAS 29, as company guidance does; "
+    _p(doc, "Actuals as reported (IFRS). FY24-FY25 include IAS 29 hyperinflation accounting for Ethiopia, and FY26A includes its unwinding "
+            "(KES 7.6bn off EBIT; Group EBIT excl. IAS 29 was KES 153.9bn). Forecasts exclude IAS 29, as company guidance does; "
             "they use our base Ethiopia scenario. Source: Safaricom results booklets and annual reports; model.", size=7.5, italic=True, color=MUTED)
     _p(doc, "Chart: Kenya segment. FY27E sits at the top of guidance; margins are held flat from FY28. Source: company data, model.", size=7.5, italic=True, color=MUTED, after=0)
     doc.add_picture(str(charts["kenya"]), width=Cm(15.5))
@@ -294,14 +302,15 @@ def build(res: dict, path: Path, charts: dict) -> Path:
              ["WACC", pct(w["wacc"], 2), "", "÷ 40.07bn shares = target price (KES)", f"{tp:.2f}"],
              ["Terminal growth (5% CPI + 1% real)", pct(inp["terminal_growth"]), "", "Terminal value share of Kenya EV", pct(kd["tv_share_of_ev"])]]
     _table(doc, wrows, [5.4, 2.4, 0.3, 6.0, 2.4], size=8.5, bold_rows=(5, 8), left_cols=(0, 3))
-    _p(doc, f"The terminal value implies {kd['implied_exit_ev_ebitda']:.1f}x FY31 Kenya EBITDA, below the 5.0x-7.1x the four African peers trade on today.", size=8.5)
+    _p(doc, f"The terminal value implies {kd['implied_exit_ev_ebitda']:.2f}x FY31 Kenya EBITDA, just below the {min(peer_ev):.2f}x-{max(peer_ev):.2f}x "
+            "trailing EV/EBITDA the four African peers trade on today.", size=8.5)
 
     _h(doc, "How sensitive is the answer?", 2)
     g_hdr = ["WACC \\ g"] + [pct(g) for g in sens["g_grid"]]
     srows = [g_hdr] + [[pct(wv, 1)] + [f"{v:.2f}" for v in row] for wv, row in zip(sens["waccs"], sens["wacc_x_g"])]
     _table(doc, srows, [2.6, 2.4, 2.4, 2.4, 2.4, 2.4], size=8.5, bold_rows=(3,))
     _p(doc, f"Target price (KES) by WACC and terminal growth; the centre is the base case. Within ±1pp of both the range is KES "
-            f"{sens['dcf_range'][0]:.2f}-{sens['dcf_range'][1]:.2f}. One percentage point on WACC moves the value by about KES 2-3. "
+            f"{sens['dcf_range'][0]:.2f}-{sens['dcf_range'][1]:.2f}. One percentage point on WACC moves the value by about {wacc_move}. "
             f"The choice of country-risk treatment matters more: KES yield + mature ERP only gives {alt['kes_mature']['target_price']:.2f}; "
             f"KES yield + (CRP less default spread) {alt['kes_plus_excess_crp']['target_price']:.2f}; a USD build converted to KES "
             f"{alt['usd_build']['target_price']:.2f}; Rock IB's 19.44% WACC {alt['rock_ib']['target_price']:.2f}.",
@@ -355,7 +364,7 @@ def build(res: dict, path: Path, charts: dict) -> Path:
         ("The Kenya shilling.", " A weaker KES raises the cost of imported network equipment and of foreign-currency liabilities, and lowers the USD value of the stock for foreign investors."),
         ("Licence costs.", " The 25-year spectrum licence renewed from 1 Jul 2026 is on the balance sheet as a payable (counted in our net debt). Future spectrum auctions and the "
                            "M-PESA licence could cost more than our capex assumption allows."),
-        ("Rates (upside and downside).", f" Each 1pp on WACC moves the target by about KES 2-3. Falling Kenyan yields (the 10y is {pct(inp['rf'])} today) would lift the value."),
+        ("Rates (upside and downside).", f" Each 1pp on WACC moves the target by about {wacc_move}. Falling Kenyan yields (the 10y is {pct(inp['rf'])} today) would lift the value."),
     ]
     for lead, txt in risks:
         _bullet(doc, txt, bold_lead=lead, size=9)
@@ -371,7 +380,9 @@ def build(res: dict, path: Path, charts: dict) -> Path:
         "IAS 29: Ethiopia was accounted for as hyperinflationary until 30 Jun 2025. Its unwinding is non-cash and mostly extra depreciation; our DCF uses cash flows, "
         "and our forecasts exclude it, as guidance does.",
         "Simplifications: Group eliminations and holding-company costs are ignored (about 0.4% of FY26 revenue); working capital is held flat; Ethiopia pays no tax in the forecast; "
-        "lease liabilities and licence payables are taken at book value; associates at book value. The target is our fair value at 31 Dec 2026, not rolled forward 12 months.",
+        "lease liabilities and licence payables are taken at book value; associates at book value. The target is our fair value at 31 Dec 2026, not rolled forward 12 months. "
+        f"The terminal value is discounted from 31 Mar 2031 (end of FY31) while the explicit cash flows are mid-period; discounting it mid-period too "
+        f"would add about KES {tv_midyear_gain:.2f} a share.",
         f"Full model, code and tests: {REPO_URL}. Interactive version: {DEMO_URL}.",
     ]
     for n in notes:

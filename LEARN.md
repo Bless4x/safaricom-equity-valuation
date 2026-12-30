@@ -313,8 +313,8 @@ Numbers: TV = 172.2 x 1.06 / (16.51% - 6.0%) = KES 1,736.3bn at 31 March 2031. D
 back to 31 December 2026 it is worth KES 906.9bn, **64% of the enterprise value**. That share is
 normal for a DCF and is the reason the WACC and g assumptions matter so much.
 
-**Sanity check:** the terminal value is 5.0x FY2031 EBITDA. The four African peers trade at 5.0x to
-7.1x EBITDA today, so our terminal value is not aggressive.
+**Sanity check:** the terminal value is 4.96x FY2031 EBITDA. The four African peers trade at 5.02x to
+7.05x trailing EBITDA today, so our terminal value is not aggressive.
 
 ### The Kenya enterprise value
 
@@ -327,6 +327,13 @@ normal for a DCF and is the reason the WACC and g assumptions matter so much.
 Sum: 510.9 + 906.9 = **KES 1,417.8bn**. Cash flows are assumed to arrive mid-year (the "mid-period
 convention"), which is why FY2028 is discounted 0.75 years rather than 1.25. The H2 FY2027 flow is
 treated as arriving at the valuation date.
+
+Notice that the terminal value is discounted 4.25 years (from 31 March 2031, the end of FY2031), not
+3.75. The Gordon formula values flows that arrive one year apart starting a year after the date it
+is measured at, so this treats FY2032 onwards as end-of-year cash. If you assume those later flows
+also arrive mid-year, as the explicit years do, you would discount the terminal value 3.75 years
+instead, which adds about KES 1.8 a share. Both conventions are used in practice; ours is the more
+conservative one. Be ready to say which you used and why.
 
 ---
 
@@ -404,7 +411,10 @@ Why it matters to us:
 - Safaricom's guidance excludes IAS 29, so our forecasts exclude it too. Mixing a forecast "excluding
   IAS 29" with history "including IAS 29" would make margins look like they jumped.
 - A DCF uses cash flows, and IAS 29 does not change cash, so the valuation is unaffected.
-- Historical FY2024-FY2025 figures in this repo are as reported, including IAS 29, and are flagged.
+- Historical figures in this repo are as reported. FY2023-FY2025 include IAS 29 restatement, and
+  FY2026 includes its unwinding: KES 7.6bn off group EBIT (EBIT excluding IAS 29 was KES 153.9bn,
+  against 146.3bn reported), mostly extra depreciation in Ethiopia. So part of the jump from FY2026
+  EBIT to our FY2027 forecast is just the accounting effect dropping out.
 
 ---
 
@@ -436,8 +446,11 @@ peers that its margins and M-PESA arguably earn.
 
 The DDM values the share as the present value of future dividends, discounted at the cost of
 equity (18.12%), with an 80% payout of forecast earnings and 6% growth after FY2031. It gives
-**KES 24.89**. It is lower than the DCF because an 80% payout leaves cash inside the business that the
-DCF counts but the DDM does not, and because it uses the higher cost of equity rather than WACC.
+**KES 24.89**. It is lower than the DCF mainly because an 80% payout leaves cash inside the business that the
+DCF counts but the DDM does not: the DDM only values what is paid out, and its 6% dividend growth
+is not linked to what the retained cash earns. Using the cost of equity is not itself a reason for
+the gap: dividends belong to shareholders, so the cost of equity is the right rate for them, just as
+the WACC is the right rate for FCFF, which belongs to lenders and shareholders together.
 
 ### Published analyst targets
 
@@ -487,7 +500,7 @@ A good structure, in under two minutes:
    1-2% of consensus."
 5. **What would change my mind.** "The discount rate is the debate: if you think the full country
    premium belongs on top of the bond yield the stock is a Sell; if you think the bond yield already
-   covers it, it is close to a Buy at 38.7. Ethiopia reaching break-even faster is the main upside."
+   covers it, it is a marginal Buy at 38.7 (+15.5%). Ethiopia reaching break-even faster is the main upside."
 
 Be ready to admit weaknesses: a single beta estimate, thin segment balance sheets, working capital
 held flat, and a terminal value that is 64% of EV.
@@ -568,8 +581,8 @@ would lower the WACC, and each point is worth about KES 3 a share.
 
 1. **Mixing currencies.** Shilling cash flows must be discounted at a shilling rate, and the
    terminal growth must be a shilling growth rate. Using a US dollar WACC on shilling cash flows makes
-   Safaricom look far more valuable than it is, because shilling cash flows include about 5% a year of
-   inflation that a dollar rate does not allow for. Every rate here is in shillings; the "USD build"
+   Safaricom look more valuable than it is, because shilling cash flows include Kenyan inflation of
+   about 5% a year, roughly 2-3 points more than the US inflation built into a dollar rate. Every rate here is in shillings; the "USD build"
    alternative converts its dollar cost of equity into shillings before using it.
 2. **Double counting.** Interest in FCFF and in the WACC; lease payments in FCFF and lease
    liabilities in net debt; the H1 FY2027 cash flow in the forecast and in the 30 September net debt;
