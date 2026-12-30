@@ -1,0 +1,25 @@
+# Safaricom's own published documents (copyright Safaricom PLC).
+# They are not redistributed here: download them from the URLs listed in
+# data/financials.json ("sources") and data/sources/README.md.
+data/sources/*
+!data/sources/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Office lock and temp files
+~$*
+*.tmp
+.~lock.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,1878 @@
+{
+  "company": "Safaricom PLC (NSE: SCOM) - Group consolidated",
+  "units": "KES m",
+  "fiscal_year_end": "31 March",
+  "sign_convention": "costs/outflows negative as printed in sources",
+  "years": {
+    "FY2022": {
+      "income_statement": {
+        "total_revenue": 298077.9,
+        "service_revenue": 281107.3,
+        "mpesa_revenue": 107691.8,
+        "voice_revenue": 83211.8,
+        "messaging_sms_revenue": 10876.7,
+        "mobile_data_revenue": 48441.0,
+        "mobile_incoming_revenue": 9848.2,
+        "other_mobile_service_revenue": 9795.3,
+        "fixed_revenue": 11242.5,
+        "handset_and_other_revenue": 14334.0,
+        "other_income": 2636.6,
+        "direct_costs": -91467.8,
+        "expected_credit_losses": -2361.2,
+        "other_operating_expenses": -55187.0,
+        "ebitda": 149061.9,
+        "depreciation_amortisation": -39933.3,
+        "ebit": 109128.6,
+        "net_finance_cost": -6439.2,
+        "share_of_associates_jv": -476.0,
+        "fair_value_investment_property": 0.0,
+        "hyperinflation_monetary_gain": 0.0,
+        "profit_before_tax": 102213.4,
+        "income_tax": -34717.3,
+        "profit_after_tax": 67496.1,
+        "profit_attributable_to_owners": 69648.1,
+        "non_controlling_interest": -2152.0,
+        "basic_eps_kes": 1.74,
+        "fixed_revenue_definition": "Fixed line and wholesale transit revenue (IoT not split out)",
+        "finance_income": 2413.4,
+        "finance_costs": -8852.6,
+        "dps_interim_kes": 0.64,
+        "dps_final_kes": 0.75,
+        "dps_total_kes": 1.39
+      },
+      "balance_sheet": {
+        "ppe": 148993.0,
+        "intangible_assets": 93647.2,
+        "indefeasible_rights_of_use": 2564.3,
+        "right_of_use_assets": 18301.7,
+        "investments_in_associates_jv": 3982.1,
+        "inventories": 4306.8,
+        "trade_and_other_receivables": 25919.2,
+        "cash_and_cash_equivalents": 30779.6,
+        "borrowings_current": 20400.0,
+        "borrowings_non_current": 44910.8,
+        "lease_liabilities_current": 5508.5,
+        "lease_liabilities_non_current": 14584.9,
+        "trade_and_other_payables_current": 41312.6,
+        "trade_and_other_payables_non_current": 4330.6,
+        "equity_attributable_to_owners": 139468.6,
+        "non_controlling_interests": 40232.3,
+        "total_equity": 179700.9,
+        "total_liabilities": 167097.7,
+        "total_assets": 346798.6
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 110700.5,
+        "purchase_of_ppe": -41058.0,
+        "purchase_of_intangibles": -96288.3,
+        "purchase_of_irus": 0.0,
+        "capex_cash_total": -137346.3,
+        "dividends_paid": -59132.3,
+        "lease_payments_principal": -3806.4,
+        "lease_payments_interest": -1347.9,
+        "lease_payments_total": -5154.3,
+        "interest_paid_on_borrowings": -2477.9
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 298077.9,
+          "service_revenue": 281107.3,
+          "ebitda": 154171.1,
+          "ebit": 114252.1,
+          "capex": 39336.2
+        },
+        "ethiopia": {
+          "total_revenue": 0.0,
+          "service_revenue": 0.0,
+          "ebitda": -5109.2,
+          "ebit": -5123.5,
+          "capex": 10442.4
+        },
+        "group": {
+          "capex": 49778.5
+        }
+      },
+      "other": {
+        "shares_in_issue": 40065428000,
+        "period": "12 months to 31 Mar 2022"
+      }
+    },
+    "FY2023": {
+      "income_statement": {
+        "total_revenue": 310904.8,
+        "service_revenue": 295692.3,
+        "mpesa_revenue": 117192.2,
+        "voice_revenue": 81053.9,
+        "messaging_sms_revenue": 11375.6,
+        "mobile_data_revenue": 53952.4,
+        "mobile_incoming_revenue": 8109.4,
+        "other_mobile_service_revenue": 10550.8,
+        "fixed_revenue": 13458.0,
+        "handset_and_other_revenue": 11449.8,
+        "other_income": 3762.7,
+        "direct_costs": -92232.1,
+        "expected_credit_losses": -4725.3,
+        "other_operating_expenses": -74085.0,
+        "ebitda": 139862.4,
+        "depreciation_amortisation": -54865.0,
+        "ebit": 84997.4,
+        "net_finance_cost": -7087.1,
+        "share_of_associates_jv": -38.2,
+        "fair_value_investment_property": 90.0,
+        "hyperinflation_monetary_gain": 10383.1,
+        "profit_before_tax": 88345.2,
+        "income_tax": -35862.4,
+        "profit_after_tax": 52482.8,
+        "profit_attributable_to_owners": 62268.9,
+        "non_controlling_interest": -9786.1,
+        "basic_eps_kes": 1.55,
+        "fixed_revenue_definition": "Fixed line and wholesale transit revenue (IoT not split out)",
+        "finance_income": 6686.7,
+        "finance_costs": -13773.8,
+        "dps_interim_kes": 0.58,
+        "dps_final_kes": 0.62,
+        "dps_total_kes": 1.2
+      },
+      "balance_sheet": {
+        "ppe": 221987.6,
+        "intangible_assets": 150198.8,
+        "indefeasible_rights_of_use": 2283.0,
+        "right_of_use_assets": 36885.5,
+        "investments_in_associates_jv": 3943.9,
+        "inventories": 3655.6,
+        "trade_and_other_receivables": 40791.5,
+        "cash_and_cash_equivalents": 22098.1,
+        "borrowings_current": 45555.4,
+        "borrowings_non_current": 42050.0,
+        "lease_liabilities_current": 5354.9,
+        "lease_liabilities_non_current": 29984.0,
+        "trade_and_other_payables_current": 70625.1,
+        "trade_and_other_payables_non_current": 27359.3,
+        "equity_attributable_to_owners": 187555.9,
+        "non_controlling_interests": 75810.0,
+        "total_equity": 263365.9,
+        "total_liabilities": 245841.1,
+        "total_assets": 509207.0
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 116151.1,
+        "purchase_of_ppe": -66331.2,
+        "purchase_of_intangibles": -5143.0,
+        "purchase_of_irus": 0.0,
+        "capex_cash_total": -71474.2,
+        "dividends_paid": -63557.8,
+        "lease_payments_principal": -8349.1,
+        "lease_payments_interest": -1768.5,
+        "lease_payments_total": -10117.6,
+        "interest_paid_on_borrowings": -6924.4
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 309121.8,
+          "service_revenue": 295181.4,
+          "ebitda": 160352.0,
+          "ebit": 116254.4,
+          "capex": 40366.2
+        },
+        "ethiopia": {
+          "total_revenue": 1834.5,
+          "service_revenue": 562.4,
+          "ebitda": -19954.0,
+          "ebit": -30721.4,
+          "capex": 55765.7
+        },
+        "group": {
+          "capex": 96131.8
+        }
+      },
+      "other": {
+        "shares_in_issue": 40065428000,
+        "period": "12 months to 31 Mar 2023"
+      }
+    },
+    "FY2024": {
+      "income_statement": {
+        "total_revenue": 349447.2,
+        "service_revenue": 335353.1,
+        "mpesa_revenue": 140006.7,
+        "voice_revenue": 80541.1,
+        "messaging_sms_revenue": 12319.2,
+        "mobile_data_revenue": 67404.3,
+        "mobile_incoming_revenue": 8567.6,
+        "other_mobile_service_revenue": 11552.0,
+        "fixed_revenue": 14962.2,
+        "handset_and_other_revenue": 10540.3,
+        "other_income": 3553.8,
+        "direct_costs": -97046.9,
+        "expected_credit_losses": -5807.4,
+        "other_operating_expenses": -83300.3,
+        "ebitda": 163292.6,
+        "depreciation_amortisation": -82947.8,
+        "ebit": 80344.8,
+        "net_finance_cost": -16641.5,
+        "share_of_associates_jv": -1379.1,
+        "fair_value_investment_property": 0.0,
+        "hyperinflation_monetary_gain": 22363.2,
+        "profit_before_tax": 84687.4,
+        "income_tax": -42029.0,
+        "profit_after_tax": 42658.4,
+        "profit_attributable_to_owners": 62991.7,
+        "non_controlling_interest": -20333.3,
+        "basic_eps_kes": 1.57,
+        "fixed_revenue_definition": "Fixed line and wholesale transit revenue (IoT not split out; not restated to the FY26 'Fixed Service and IoT' basis)",
+        "finance_income": 5459.6,
+        "finance_costs": -22101.1,
+        "dps_interim_kes": 0.55,
+        "dps_final_kes": 0.65,
+        "dps_total_kes": 1.2
+      },
+      "balance_sheet": {
+        "ppe": 277041.3,
+        "intangible_assets": 194280.7,
+        "indefeasible_rights_of_use": 2001.7,
+        "right_of_use_assets": 59455.7,
+        "investments_in_associates_jv": 3542.5,
+        "inventories": 4526.0,
+        "trade_and_other_receivables": 48119.0,
+        "cash_and_cash_equivalents": 22868.2,
+        "borrowings_current": 45053.6,
+        "borrowings_non_current": 63093.2,
+        "lease_liabilities_current": 6411.0,
+        "lease_liabilities_non_current": 48474.3,
+        "trade_and_other_payables_current": 94919.5,
+        "trade_and_other_payables_non_current": 19458.6,
+        "equity_attributable_to_owners": 226349.1,
+        "non_controlling_interests": 109398.8,
+        "total_equity": 335747.9,
+        "total_liabilities": 305416.4,
+        "total_assets": 641164.3
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 107923.6,
+        "purchase_of_ppe": -66636.1,
+        "purchase_of_intangibles": -30992.5,
+        "purchase_of_irus": 0.0,
+        "capex_cash_total": -97628.6,
+        "dividends_paid": -42010.4,
+        "lease_payments_principal": -7727.1,
+        "lease_payments_interest": -1913.7,
+        "lease_payments_total": -9640.8,
+        "interest_paid_on_borrowings": -12776.5
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 342098.0,
+          "service_revenue": 329805.5,
+          "ebitda": 186981.6,
+          "ebit": 139929.8,
+          "capex": 47292.6
+        },
+        "ethiopia": {
+          "total_revenue": 7379.9,
+          "service_revenue": 5758.3,
+          "ebitda": -23699.6,
+          "ebit": -59595.6,
+          "capex": 46248.1
+        },
+        "group": {
+          "capex": 93540.7
+        }
+      },
+      "other": {
+        "shares_in_issue": 40065428000,
+        "period": "12 months to 31 Mar 2024"
+      }
+    },
+    "FY2025": {
+      "income_statement": {
+        "total_revenue": 388688.9,
+        "service_revenue": 371415.4,
+        "mpesa_revenue": 161131.2,
+        "handset_and_other_revenue": 13018.0,
+        "other_income": 4255.5,
+        "direct_costs": -101081.3,
+        "expected_credit_losses": -11146.0,
+        "other_operating_expenses": -104310.7,
+        "ebitda": 172150.9,
+        "depreciation_amortisation": -68100.8,
+        "ebit": 104050.1,
+        "net_finance_cost": -20909.4,
+        "share_of_associates_jv": -1177.5,
+        "fair_value_investment_property": 25.0,
+        "hyperinflation_monetary_gain": 11222.3,
+        "profit_before_tax": 93210.5,
+        "income_tax": -47453.3,
+        "profit_after_tax": 45757.2,
+        "profit_attributable_to_owners": 69798.7,
+        "non_controlling_interest": -24041.5,
+        "basic_eps_kes": 1.74,
+        "voice_revenue": 81958.9,
+        "messaging_sms_revenue": 12559.4,
+        "mobile_data_revenue": 78521.4,
+        "mobile_incoming_revenue": 8136.7,
+        "other_mobile_service_revenue": 11373.4,
+        "fixed_revenue": 17734.4,
+        "fixed_revenue_definition": "Fixed Service and IoT revenue as restated in FY26 booklet (fixed line & wholesale transit 16,798.7 + IoT 935.7)",
+        "finance_income": 9222.1,
+        "finance_costs": -30131.5,
+        "dps_interim_kes": 0.55,
+        "dps_final_kes": 0.65,
+        "dps_total_kes": 1.2
+      },
+      "balance_sheet": {
+        "ppe": 247200.9,
+        "intangible_assets": 111455.8,
+        "indefeasible_rights_of_use": 3210.6,
+        "right_of_use_assets": 38749.6,
+        "investments_in_associates_jv": 7046.7,
+        "inventories": 2937.0,
+        "trade_and_other_receivables": 43739.3,
+        "cash_and_cash_equivalents": 29995.7,
+        "borrowings_current": 42686.0,
+        "borrowings_non_current": 64744.4,
+        "lease_liabilities_current": 6336.8,
+        "lease_liabilities_non_current": 45626.2,
+        "trade_and_other_payables_current": 84571.5,
+        "trade_and_other_payables_non_current": 20464.5,
+        "equity_attributable_to_owners": 177695.3,
+        "non_controlling_interests": 46325.8,
+        "total_equity": 224021.1,
+        "total_liabilities": 291263.1,
+        "total_assets": 515284.2
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 137722.8,
+        "purchase_of_ppe": -60792.7,
+        "purchase_of_intangibles": -12238.5,
+        "purchase_of_irus": -1532.5,
+        "capex_cash_total": -74563.7,
+        "dividends_paid": -53227.8,
+        "lease_payments_principal": -7808.6,
+        "lease_payments_interest": -3200.4,
+        "lease_payments_total": -11009.0,
+        "interest_paid_on_borrowings": -14893.5
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 381196.8,
+          "service_revenue": 364282.7,
+          "ebitda": 205782.6,
+          "ebit": 158145.8,
+          "capex": 52111.2
+        },
+        "ethiopia": {
+          "total_revenue": 7908.5,
+          "service_revenue": 7548.6,
+          "ebitda": -33692.2,
+          "ebit": -54156.3,
+          "capex": 39194.9
+        },
+        "group": {
+          "capex": 91306.2
+        }
+      },
+      "other": {
+        "shares_in_issue": 40065428000,
+        "period": "12 months to 31 Mar 2025"
+      }
+    },
+    "FY2026": {
+      "income_statement": {
+        "total_revenue": 427559.1,
+        "service_revenue": 414137.4,
+        "mpesa_revenue": 182741.9,
+        "handset_and_other_revenue": 6854.7,
+        "other_income": 6567.0,
+        "direct_costs": -104419.6,
+        "expected_credit_losses": -4013.1,
+        "other_operating_expenses": -98864.4,
+        "ebitda": 220262.0,
+        "depreciation_amortisation": -73940.1,
+        "ebit": 146321.9,
+        "net_finance_cost": -19685.0,
+        "share_of_associates_jv": 271.0,
+        "fair_value_investment_property": -90.0,
+        "hyperinflation_monetary_gain": 0.0,
+        "profit_before_tax": 126817.9,
+        "income_tax": -53141.9,
+        "profit_after_tax": 73676.0,
+        "profit_attributable_to_owners": 95608.6,
+        "non_controlling_interest": -21932.6,
+        "voice_revenue": 84824.8,
+        "messaging_sms_revenue": 11170.1,
+        "mobile_data_revenue": 92912.9,
+        "mobile_incoming_revenue": 9475.2,
+        "other_mobile_service_revenue": 13004.5,
+        "fixed_revenue": 20008.0,
+        "fixed_revenue_definition": "Fixed Service and IoT revenue (fixed line & wholesale transit 18,877.4 + IoT 1,130.6)",
+        "finance_income": 6223.8,
+        "finance_costs": -25908.8,
+        "basic_eps_kes": 2.39,
+        "dps_interim_kes": 0.85,
+        "dps_final_kes": 1.15,
+        "dps_total_kes": 2.0
+      },
+      "balance_sheet": {
+        "ppe": 248886.8,
+        "intangible_assets": 108165.0,
+        "indefeasible_rights_of_use": 2624.3,
+        "right_of_use_assets": 38370.1,
+        "investments_in_associates_jv": 7367.9,
+        "inventories": 1619.5,
+        "trade_and_other_receivables": 39416.9,
+        "cash_and_cash_equivalents": 26955.3,
+        "borrowings_current": 25540.4,
+        "borrowings_non_current": 83714.6,
+        "lease_liabilities_current": 8824.8,
+        "lease_liabilities_non_current": 48685.7,
+        "trade_and_other_payables_current": 80263.9,
+        "trade_and_other_payables_non_current": 14569.8,
+        "equity_attributable_to_owners": 201134.8,
+        "non_controlling_interests": 29786.3,
+        "total_equity": 230921.1,
+        "total_liabilities": 287124.3,
+        "total_assets": 518045.4
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 169907.8,
+        "purchase_of_ppe": -80149.7,
+        "purchase_of_intangibles": -11674.7,
+        "purchase_of_irus": 0.0,
+        "capex_cash_total": -91824.4,
+        "dividends_paid": -60555.0,
+        "lease_payments_principal": -3984.4,
+        "lease_payments_interest": -6545.4,
+        "lease_payments_total": -10529.8,
+        "interest_paid_on_borrowings": -10110.8
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 412089.0,
+          "service_revenue": 400794.6,
+          "ebitda": 233885.7,
+          "ebit": 182303.9,
+          "capex": 55785.2
+        },
+        "ethiopia": {
+          "total_revenue": 17355.7,
+          "service_revenue": 14082.8,
+          "ebitda": -15352.6,
+          "ebit": -37710.7,
+          "capex": 18731.0
+        },
+        "group": {
+          "capex": 74516.1
+        }
+      },
+      "other": {
+        "shares_in_issue": 40065428000,
+        "period": "12 months to 31 Mar 2026"
+      }
+    },
+    "H1FY2027": {
+      "income_statement": {
+        "total_revenue": 233683.2,
+        "service_revenue": 226062.9,
+        "mpesa_revenue": 100081.2,
+        "handset_and_other_revenue": 5486.5,
+        "other_income": 2133.8,
+        "direct_costs": -57549.2,
+        "expected_credit_losses": -2412.4,
+        "other_operating_expenses": -44536.9,
+        "ebitda": 129184.7,
+        "depreciation_amortisation": -38043.4,
+        "ebit": 91141.3,
+        "net_finance_cost": -9910.3,
+        "share_of_associates_jv": 95.8,
+        "profit_before_tax": 81326.8,
+        "income_tax": -30975.7,
+        "profit_after_tax": 50351.1,
+        "profit_attributable_to_owners": 58154.2,
+        "non_controlling_interest": -7803.1,
+        "basic_eps_kes": 1.45,
+        "fair_value_investment_property": null,
+        "hyperinflation_monetary_gain": null,
+        "voice_revenue": 43852.4,
+        "messaging_sms_revenue": 5133.9,
+        "mobile_data_revenue": 53094.5,
+        "mobile_incoming_revenue": 4876.1,
+        "other_mobile_service_revenue": 6642.8,
+        "fixed_revenue": 12382.1,
+        "fixed_revenue_definition": "Fixed Service and IoT revenue (fixed line & wholesale transit 10,893.0 + IoT 669.0 + public sector revenue 820.1)",
+        "finance_income": null,
+        "finance_costs": null,
+        "dps_interim_kes": null,
+        "dps_final_kes": null,
+        "dps_total_kes": null
+      },
+      "balance_sheet": {
+        "ppe": 258797.1,
+        "intangible_assets": 133515.8,
+        "indefeasible_rights_of_use": 0.0,
+        "right_of_use_assets": 49075.0,
+        "investments_in_associates_jv": 7463.5,
+        "inventories": 1765.7,
+        "trade_and_other_receivables": 41367.1,
+        "cash_and_cash_equivalents": 40484.6,
+        "borrowings_current": 45645.0,
+        "borrowings_non_current": 93425.6,
+        "lease_liabilities_current": 13257.2,
+        "lease_liabilities_non_current": 54403.6,
+        "trade_and_other_payables_current": 71688.7,
+        "trade_and_other_payables_non_current": 32227.2,
+        "equity_attributable_to_owners": 210735.8,
+        "non_controlling_interests": 25584.6,
+        "total_equity": 236320.4,
+        "total_liabilities": 337482.7,
+        "total_assets": 573803.1
+      },
+      "cash_flow": {
+        "net_cash_from_operating_activities": 91923.5,
+        "purchase_of_ppe": -40273.0,
+        "purchase_of_intangibles": -14510.7,
+        "purchase_of_irus": 0.0,
+        "capex_cash_total": -54783.7,
+        "dividends_paid": -45559.1,
+        "lease_payments_principal": -3918.7,
+        "lease_payments_interest": -3051.2,
+        "lease_payments_total": -6969.9,
+        "interest_paid_on_borrowings": -4595.7
+      },
+      "segments": {
+        "kenya": {
+          "total_revenue": 223380.6,
+          "service_revenue": 215962.9,
+          "ebitda": 128937.7,
+          "ebit": 101813.0,
+          "capex": 35262.1
+        },
+        "ethiopia": {
+          "total_revenue": 11163.3,
+          "service_revenue": 10615.9,
+          "ebitda": -434.4,
+          "ebit": -11353.1,
+          "capex": 5011.0
+        },
+        "group": {
+          "capex": 40273.0
+        }
+      },
+      "other": {
+        "shares_in_issue": null,
+        "period": "six months to 30 Sep 2026"
+      }
+    }
+  },
+  "guidance": {
+    "FY2027": {
+      "basis": "KES bn; excludes IAS 29 (hyperinflation) impact",
+      "group_ebit_bn": [
+        180,
+        187
+      ],
+      "group_capex_bn": [
+        64,
+        70
+      ],
+      "kenya_ebit_bn": [
+        195,
+        199
+      ],
+      "ethiopia_ebit_bn": [
+        -15,
+        -12
+      ],
+      "kenya_capex_bn": [
+        58,
+        61
+      ],
+      "ethiopia_capex_bn": [
+        6,
+        9
+      ],
+      "fy2026_actual_for_reference_bn": {
+        "group_ebit_excl_ias29": 153.9,
+        "kenya_ebit": 182.3,
+        "ethiopia_ebit_excl_ias29": -30.1,
+        "group_capex": 74.5,
+        "kenya_capex": 55.8,
+        "ethiopia_capex": 18.7
+      },
+      "status_at_H1FY2027": "Retained ('FY27 Guidance Retained') in HY27 investor presentation"
+    },
+    "history": {
+      "FY2026_guidance_given_May_2025": {
+        "group_ebit_bn": [
+          144,
+          150
+        ],
+        "group_capex_bn": [
+          72,
+          78
+        ],
+        "kenya_ebit_bn": [
+          170,
+          173
+        ],
+        "ethiopia_ebit_bn": [
+          -26,
+          -23
+        ],
+        "kenya_capex_bn": [
+          54,
+          57
+        ],
+        "ethiopia_capex_bn": [
+          18,
+          21
+        ]
+      },
+      "FY2025_guidance_given_May_2024": {
+        "group_ebit_bn": [
+          103,
+          109
+        ],
+        "group_capex_bn": [
+          73,
+          79
+        ],
+        "kenya_ebit_bn": [
+          149,
+          152
+        ],
+        "ethiopia_ebit_bn": [
+          -46,
+          -43
+        ],
+        "kenya_capex_bn": [
+          52,
+          55
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Safaricom FY26 Earnings Booklet (7 May 2026)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf",
+      "local_file": "data/sources/FY26-Earnings-Booklet-2026-7th-May-2026.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s2",
+      "title": "Safaricom FY26 Investor Presentation (7 May 2026)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Investor-Presentation-7TH-May-2026.pdf",
+      "local_file": "data/sources/FY26-Investor-Presentation-7TH-May-2026.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s3",
+      "title": "Safaricom FY26 Press Release - condensed audited results (7 May 2026)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Press-Release-7th-May-2026.pdf",
+      "local_file": "data/sources/FY26-Press-Release-7th-May-2026.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s4",
+      "title": "Safaricom PLC 2026 Annual Report",
+      "url": "https://www.safaricom.co.ke/images/Downloads/2026_Safaricom_Annual_Report_Updated.pdf",
+      "local_file": "data/sources/2026_Safaricom_Annual_Report_Updated.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s5",
+      "title": "Safaricom FY25 Earnings Booklet (9 May 2025)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY25-Earnings-Booklet_May-9-2025.pdf",
+      "local_file": "data/sources/FY25-Earnings-Booklet_May-9-2025.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s6",
+      "title": "Safaricom FY25 Investor Presentation (9 May 2025)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY25-Investor-Presentation-9-May-2025_R.pdf",
+      "local_file": "data/sources/FY25-Investor-Presentation-9-May-2025_R.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s7",
+      "title": "Safaricom PLC 2025 Annual Report",
+      "url": "https://www.safaricom.co.ke/images/Downloads/annual-2025-report.pdf",
+      "local_file": "data/sources/annual-2025-report.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s8",
+      "title": "Safaricom FY24 Results Booklet (9 May 2024)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY24-Results-Booklet-9-May-2024.pdf",
+      "local_file": "data/sources/FY24-Results-Booklet-9-May-2024.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s9",
+      "title": "Safaricom FY24 Investor Presentation (9 May 2024)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY24-Investor-Presentation-9th-May-2024.pdf",
+      "local_file": "data/sources/FY24-Investor-Presentation-9th-May-2024.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s10",
+      "title": "Safaricom PLC 2024 Annual Report",
+      "url": "https://www.safaricom.co.ke/images/Downloads/2024-Annual-Report-Update.pdf",
+      "local_file": "data/sources/2024-Annual-Report-Update.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s11",
+      "title": "Safaricom FY23 Results Booklet (11 May 2023)",
+      "url": "https://www.safaricom.co.ke/images/calendars/FY23-Results-Booklet-11-May-2023.pdf",
+      "local_file": "data/sources/FY23-Results-Booklet-11-May-2023.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s12",
+      "title": "Safaricom FY23 Investor Presentation (11 May 2023)",
+      "url": "https://www.safaricom.co.ke/images/calendars/FY23-Investor-Presentation-11-May-2023.pdf",
+      "local_file": "data/sources/FY23-Investor-Presentation-11-May-2023.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s13",
+      "title": "Safaricom PLC 2023 Annual Report",
+      "url": "https://www.safaricom.co.ke/images/Downloads/2023-Safaricom-Annual-Report.pdf",
+      "local_file": "data/sources/2023-Safaricom-Annual-Report.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s14",
+      "title": "Safaricom FY22 Results Booklet (12 May 2022)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY22-Results-Booklet-12-May-2022.pdf",
+      "local_file": "data/sources/FY22-Results-Booklet-12-May-2022.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s15",
+      "title": "Safaricom FY22 Investor Presentation (12 May 2022)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/FY22_Investor_Presentation_12_May_2022__.pdf",
+      "local_file": "data/sources/FY22_Investor_Presentation_12_May_2022__.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s16",
+      "title": "Safaricom PLC 2022 Annual Report",
+      "url": "https://www.safaricom.co.ke/images/Downloads/Safaricom_IR_2022_Final.pdf",
+      "local_file": "data/sources/Safaricom_IR_2022_Final.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s17",
+      "title": "Safaricom HY27 Earnings Booklet (six months to 30 Sep 2026)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/HY27-Earnings-Booklet.pdf",
+      "local_file": "data/sources/HY27-Earnings-Booklet.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s18",
+      "title": "Safaricom HY27 Investor Presentation",
+      "url": "https://www.safaricom.co.ke/images/Downloads/HY27-Investor-Presentation.pdf",
+      "local_file": "data/sources/HY27-Investor-Presentation.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s19",
+      "title": "Safaricom HY27 Press Release - condensed unaudited results (approved 4 Nov 2026)",
+      "url": "https://www.safaricom.co.ke/images/Downloads/HY27-Press-Release.pdf",
+      "local_file": "data/sources/HY27-Press-Release.pdf",
+      "accessed": "2026-12-30"
+    }
+  ],
+  "field_sources": {
+    "FY2026.income_statement.total_revenue": "s1 p.14",
+    "FY2026.income_statement.service_revenue": "s1 p.14",
+    "FY2026.income_statement.mpesa_revenue": "s1 p.14",
+    "FY2026.income_statement.handset_and_other_revenue": "s1 p.14",
+    "FY2026.income_statement.other_income": "s1 p.14",
+    "FY2026.income_statement.direct_costs": "s1 p.14",
+    "FY2026.income_statement.expected_credit_losses": "s1 p.14",
+    "FY2026.income_statement.other_operating_expenses": "s1 p.14",
+    "FY2026.income_statement.ebitda": "s1 p.14",
+    "FY2026.income_statement.depreciation_amortisation": "s1 p.14",
+    "FY2026.income_statement.ebit": "s1 p.14",
+    "FY2026.income_statement.net_finance_cost": "s1 p.14",
+    "FY2026.income_statement.share_of_associates_jv": "s1 p.14",
+    "FY2026.income_statement.fair_value_investment_property": "s1 p.14",
+    "FY2026.income_statement.hyperinflation_monetary_gain": "s1 p.14",
+    "FY2026.income_statement.profit_before_tax": "s1 p.14",
+    "FY2026.income_statement.income_tax": "s1 p.14",
+    "FY2026.income_statement.profit_after_tax": "s1 p.14",
+    "FY2026.income_statement.profit_attributable_to_owners": "s1 p.14",
+    "FY2026.income_statement.non_controlling_interest": "s1 p.14",
+    "FY2026.income_statement.voice_revenue": "s1 p.21 (note 3B.a)",
+    "FY2026.income_statement.messaging_sms_revenue": "s1 p.21 (note 3B.a)",
+    "FY2026.income_statement.mobile_data_revenue": "s1 p.21 (note 3B.a)",
+    "FY2026.income_statement.mobile_incoming_revenue": "s1 p.21 (note 3B.a)",
+    "FY2026.income_statement.other_mobile_service_revenue": "s1 p.21 (note 3B.a)",
+    "FY2026.income_statement.fixed_revenue": "s1 p.14 / p.22 (note 3B.b)",
+    "FY2026.income_statement.fixed_revenue_definition": "s1 p.22",
+    "FY2026.income_statement.finance_income": "s4 PDF p.152 (printed p.148) and note 8/9 PDF p.196",
+    "FY2026.income_statement.finance_costs": "s4 PDF p.152 (printed p.148) and note 8/9 PDF p.196",
+    "FY2026.income_statement.basic_eps_kes": "s3 p.1 (statement of profit or loss)",
+    "FY2026.income_statement.dps_interim_kes": "s1 p.7",
+    "FY2026.income_statement.dps_final_kes": "s1 p.7",
+    "FY2026.income_statement.dps_total_kes": "s1 p.7",
+    "FY2026.balance_sheet.ppe": "s1 p.15",
+    "FY2026.balance_sheet.intangible_assets": "s1 p.15",
+    "FY2026.balance_sheet.indefeasible_rights_of_use": "s1 p.15",
+    "FY2026.balance_sheet.right_of_use_assets": "s1 p.15",
+    "FY2026.balance_sheet.investments_in_associates_jv": "s1 p.15",
+    "FY2026.balance_sheet.inventories": "s1 p.15",
+    "FY2026.balance_sheet.trade_and_other_receivables": "s1 p.15",
+    "FY2026.balance_sheet.cash_and_cash_equivalents": "s1 p.15",
+    "FY2026.balance_sheet.borrowings_current": "s1 p.15",
+    "FY2026.balance_sheet.borrowings_non_current": "s1 p.15",
+    "FY2026.balance_sheet.lease_liabilities_current": "s1 p.15",
+    "FY2026.balance_sheet.lease_liabilities_non_current": "s1 p.15",
+    "FY2026.balance_sheet.trade_and_other_payables_current": "s1 p.15",
+    "FY2026.balance_sheet.trade_and_other_payables_non_current": "s1 p.15",
+    "FY2026.balance_sheet.equity_attributable_to_owners": "s1 p.15",
+    "FY2026.balance_sheet.non_controlling_interests": "s1 p.15",
+    "FY2026.balance_sheet.total_equity": "s1 p.15",
+    "FY2026.balance_sheet.total_liabilities": "s1 p.15",
+    "FY2026.balance_sheet.total_assets": "s1 p.15",
+    "FY2026.cash_flow.net_cash_from_operating_activities": "s1 p.19",
+    "FY2026.cash_flow.purchase_of_ppe": "s1 p.19",
+    "FY2026.cash_flow.purchase_of_intangibles": "s1 p.19",
+    "FY2026.cash_flow.purchase_of_irus": "s1 p.19",
+    "FY2026.cash_flow.capex_cash_total": "s1 p.19",
+    "FY2026.cash_flow.dividends_paid": "s1 p.19",
+    "FY2026.cash_flow.lease_payments_principal": "s1 p.19",
+    "FY2026.cash_flow.lease_payments_interest": "s1 p.19",
+    "FY2026.cash_flow.lease_payments_total": "s1 p.19",
+    "FY2026.cash_flow.interest_paid_on_borrowings": "s1 p.19",
+    "FY2025.income_statement.total_revenue": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.service_revenue": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.mpesa_revenue": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.handset_and_other_revenue": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.other_income": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.direct_costs": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.expected_credit_losses": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.other_operating_expenses": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.ebitda": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.depreciation_amortisation": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.ebit": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.net_finance_cost": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.share_of_associates_jv": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.fair_value_investment_property": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.hyperinflation_monetary_gain": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.profit_before_tax": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.income_tax": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.profit_after_tax": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.profit_attributable_to_owners": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.non_controlling_interest": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.basic_eps_kes": "s1 p.14 (FY25 comparative)",
+    "FY2025.income_statement.voice_revenue": "s1 p.21 (note 3B.a, FY25 comparative)",
+    "FY2025.income_statement.messaging_sms_revenue": "s1 p.21 (note 3B.a, FY25 comparative)",
+    "FY2025.income_statement.mobile_data_revenue": "s1 p.21 (note 3B.a, FY25 comparative)",
+    "FY2025.income_statement.mobile_incoming_revenue": "s1 p.21 (note 3B.a, FY25 comparative)",
+    "FY2025.income_statement.other_mobile_service_revenue": "s1 p.21 (note 3B.a, FY25 comparative)",
+    "FY2025.income_statement.fixed_revenue": "s1 p.22 (note 3B.b, FY25 comparative)",
+    "FY2025.income_statement.fixed_revenue_definition": "s1 p.22",
+    "FY2025.income_statement.finance_income": "s4 PDF p.152 and note 8/9 PDF p.196 (FY25 comparative)",
+    "FY2025.income_statement.finance_costs": "s4 PDF p.152 and note 8/9 PDF p.196 (FY25 comparative)",
+    "FY2025.income_statement.dps_interim_kes": "s5 p.5",
+    "FY2025.income_statement.dps_final_kes": "s5 p.5",
+    "FY2025.income_statement.dps_total_kes": "s1 p.7 ('2025: KShs 1.20 per share')",
+    "FY2025.balance_sheet.ppe": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.intangible_assets": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.indefeasible_rights_of_use": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.right_of_use_assets": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.investments_in_associates_jv": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.inventories": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.trade_and_other_receivables": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.cash_and_cash_equivalents": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.borrowings_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.borrowings_non_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.lease_liabilities_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.lease_liabilities_non_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.trade_and_other_payables_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.trade_and_other_payables_non_current": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.equity_attributable_to_owners": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.non_controlling_interests": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.total_equity": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.total_liabilities": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.balance_sheet.total_assets": "s1 p.15 (31-Mar-25 comparative)",
+    "FY2025.cash_flow.net_cash_from_operating_activities": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.purchase_of_ppe": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.purchase_of_intangibles": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.purchase_of_irus": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.capex_cash_total": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.dividends_paid": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.lease_payments_principal": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.lease_payments_interest": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.lease_payments_total": "s1 p.19 (FY25 comparative)",
+    "FY2025.cash_flow.interest_paid_on_borrowings": "s1 p.19 (FY25 comparative)",
+    "FY2024.income_statement.total_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.service_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.mpesa_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.voice_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.messaging_sms_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.mobile_data_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.mobile_incoming_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.other_mobile_service_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.fixed_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.handset_and_other_revenue": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.other_income": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.direct_costs": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.expected_credit_losses": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.other_operating_expenses": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.ebitda": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.depreciation_amortisation": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.ebit": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.net_finance_cost": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.share_of_associates_jv": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.fair_value_investment_property": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.hyperinflation_monetary_gain": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.profit_before_tax": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.income_tax": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.profit_after_tax": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.profit_attributable_to_owners": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.non_controlling_interest": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.basic_eps_kes": "s5 p.10 (FY24 comparative)",
+    "FY2024.income_statement.fixed_revenue_definition": "s5 p.10",
+    "FY2024.income_statement.finance_income": "s7 notes 8 & 9 PDF p.245-246 (FY24 comparative)",
+    "FY2024.income_statement.finance_costs": "s7 notes 8 & 9 PDF p.245-246 (FY24 comparative)",
+    "FY2024.income_statement.dps_interim_kes": "s9 p.49",
+    "FY2024.income_statement.dps_final_kes": "s9 p.49",
+    "FY2024.income_statement.dps_total_kes": "s9 p.49",
+    "FY2024.balance_sheet.ppe": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.intangible_assets": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.indefeasible_rights_of_use": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.right_of_use_assets": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.investments_in_associates_jv": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.inventories": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.trade_and_other_receivables": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.cash_and_cash_equivalents": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.borrowings_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.borrowings_non_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.lease_liabilities_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.lease_liabilities_non_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.trade_and_other_payables_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.trade_and_other_payables_non_current": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.equity_attributable_to_owners": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.non_controlling_interests": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.total_equity": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.total_liabilities": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.balance_sheet.total_assets": "s5 p.11 (31-Mar-24 comparative)",
+    "FY2024.cash_flow.net_cash_from_operating_activities": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.purchase_of_ppe": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.purchase_of_intangibles": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.purchase_of_irus": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.capex_cash_total": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.dividends_paid": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.lease_payments_principal": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.lease_payments_interest": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.lease_payments_total": "s5 p.12 (FY24 comparative)",
+    "FY2024.cash_flow.interest_paid_on_borrowings": "s5 p.12 (FY24 comparative)",
+    "FY2023.income_statement.total_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.service_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.mpesa_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.voice_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.messaging_sms_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.mobile_data_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.mobile_incoming_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.other_mobile_service_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.fixed_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.handset_and_other_revenue": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.other_income": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.direct_costs": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.expected_credit_losses": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.other_operating_expenses": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.ebitda": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.depreciation_amortisation": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.ebit": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.net_finance_cost": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.share_of_associates_jv": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.fair_value_investment_property": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.hyperinflation_monetary_gain": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.profit_before_tax": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.income_tax": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.profit_after_tax": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.profit_attributable_to_owners": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.non_controlling_interest": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.basic_eps_kes": "s8 p.9 (FY23 comparative)",
+    "FY2023.income_statement.fixed_revenue_definition": "s8 p.9",
+    "FY2023.income_statement.finance_income": "s10 notes 8 & 9 PDF p.227 (FY23 comparative, restated gross-up)",
+    "FY2023.income_statement.finance_costs": "s10 notes 8 & 9 PDF p.227 (FY23 comparative, restated gross-up)",
+    "FY2023.income_statement.dps_interim_kes": "s12 p.44",
+    "FY2023.income_statement.dps_final_kes": "s12 p.44",
+    "FY2023.income_statement.dps_total_kes": "s12 p.44",
+    "FY2023.balance_sheet.ppe": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.intangible_assets": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.indefeasible_rights_of_use": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.right_of_use_assets": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.investments_in_associates_jv": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.inventories": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.trade_and_other_receivables": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.cash_and_cash_equivalents": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.borrowings_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.borrowings_non_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.lease_liabilities_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.lease_liabilities_non_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.trade_and_other_payables_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.trade_and_other_payables_non_current": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.equity_attributable_to_owners": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.non_controlling_interests": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.total_equity": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.total_liabilities": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.balance_sheet.total_assets": "s8 p.10 (31-Mar-23 comparative)",
+    "FY2023.cash_flow.net_cash_from_operating_activities": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.purchase_of_ppe": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.purchase_of_intangibles": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.purchase_of_irus": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.capex_cash_total": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.dividends_paid": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.lease_payments_principal": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.lease_payments_interest": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.lease_payments_total": "s8 p.11 (FY23 comparative)",
+    "FY2023.cash_flow.interest_paid_on_borrowings": "s8 p.11 (FY23 comparative)",
+    "FY2022.income_statement.total_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.service_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.mpesa_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.voice_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.messaging_sms_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.mobile_data_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.mobile_incoming_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.other_mobile_service_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.fixed_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.handset_and_other_revenue": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.other_income": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.direct_costs": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.expected_credit_losses": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.other_operating_expenses": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.ebitda": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.depreciation_amortisation": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.ebit": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.net_finance_cost": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.share_of_associates_jv": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.fair_value_investment_property": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.hyperinflation_monetary_gain": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.profit_before_tax": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.income_tax": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.profit_after_tax": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.profit_attributable_to_owners": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.non_controlling_interest": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.basic_eps_kes": "s11 p.8 (FY22 comparative)",
+    "FY2022.income_statement.fixed_revenue_definition": "s11 p.8",
+    "FY2022.income_statement.finance_income": "s13 PDF p.188 (statement of profit or loss, FY22 comparative); notes PDF p.227-228",
+    "FY2022.income_statement.finance_costs": "s13 PDF p.188 (statement of profit or loss, FY22 comparative); notes PDF p.227-228",
+    "FY2022.income_statement.dps_interim_kes": "s15 p.34",
+    "FY2022.income_statement.dps_final_kes": "s15 p.34",
+    "FY2022.income_statement.dps_total_kes": "s15 p.34",
+    "FY2022.balance_sheet.ppe": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.intangible_assets": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.indefeasible_rights_of_use": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.right_of_use_assets": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.investments_in_associates_jv": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.inventories": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.trade_and_other_receivables": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.cash_and_cash_equivalents": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.borrowings_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.borrowings_non_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.lease_liabilities_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.lease_liabilities_non_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.trade_and_other_payables_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.trade_and_other_payables_non_current": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.equity_attributable_to_owners": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.non_controlling_interests": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.total_equity": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.total_liabilities": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.balance_sheet.total_assets": "s13 PDF p.189-190 (31-Mar-22 comparative)",
+    "FY2022.cash_flow.net_cash_from_operating_activities": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.purchase_of_ppe": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.purchase_of_intangibles": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.purchase_of_irus": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.capex_cash_total": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.dividends_paid": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.lease_payments_principal": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.lease_payments_interest": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.lease_payments_total": "s11 p.10 (FY22 comparative)",
+    "FY2022.cash_flow.interest_paid_on_borrowings": "s11 p.10 (FY22 comparative)",
+    "H1FY2027.income_statement.total_revenue": "s17 p.14",
+    "H1FY2027.income_statement.service_revenue": "s17 p.14",
+    "H1FY2027.income_statement.mpesa_revenue": "s17 p.14",
+    "H1FY2027.income_statement.handset_and_other_revenue": "s17 p.14",
+    "H1FY2027.income_statement.other_income": "s17 p.14",
+    "H1FY2027.income_statement.direct_costs": "s17 p.14",
+    "H1FY2027.income_statement.expected_credit_losses": "s17 p.14",
+    "H1FY2027.income_statement.other_operating_expenses": "s17 p.14",
+    "H1FY2027.income_statement.ebitda": "s17 p.14",
+    "H1FY2027.income_statement.depreciation_amortisation": "s17 p.14",
+    "H1FY2027.income_statement.ebit": "s17 p.14",
+    "H1FY2027.income_statement.net_finance_cost": "s17 p.14",
+    "H1FY2027.income_statement.share_of_associates_jv": "s17 p.14",
+    "H1FY2027.income_statement.profit_before_tax": "s17 p.14",
+    "H1FY2027.income_statement.income_tax": "s17 p.14",
+    "H1FY2027.income_statement.profit_after_tax": "s17 p.14",
+    "H1FY2027.income_statement.profit_attributable_to_owners": "s17 p.14",
+    "H1FY2027.income_statement.non_controlling_interest": "s17 p.14",
+    "H1FY2027.income_statement.basic_eps_kes": "s17 p.14",
+    "H1FY2027.income_statement.voice_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.messaging_sms_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.mobile_data_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.mobile_incoming_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.other_mobile_service_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.fixed_revenue": "s17 p.19 (Group column)",
+    "H1FY2027.income_statement.fixed_revenue_definition": "s17 p.19",
+    "H1FY2027.balance_sheet.ppe": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.intangible_assets": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.indefeasible_rights_of_use": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.right_of_use_assets": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.investments_in_associates_jv": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.inventories": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.trade_and_other_receivables": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.cash_and_cash_equivalents": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.borrowings_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.borrowings_non_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.lease_liabilities_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.lease_liabilities_non_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.trade_and_other_payables_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.trade_and_other_payables_non_current": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.equity_attributable_to_owners": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.non_controlling_interests": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.total_equity": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.total_liabilities": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.balance_sheet.total_assets": "s17 p.15 (30-Sep-26)",
+    "H1FY2027.cash_flow.net_cash_from_operating_activities": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.purchase_of_ppe": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.purchase_of_intangibles": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.purchase_of_irus": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.capex_cash_total": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.dividends_paid": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.lease_payments_principal": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.lease_payments_interest": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.lease_payments_total": "s17 p.18 (six months to 30 Sep 2026)",
+    "H1FY2027.cash_flow.interest_paid_on_borrowings": "s17 p.18 (six months to 30 Sep 2026)",
+    "FY2026.segments.kenya.total_revenue": "s1 p.20",
+    "FY2026.segments.kenya.service_revenue": "s1 p.20",
+    "FY2026.segments.kenya.ebitda": "s1 p.20",
+    "FY2026.segments.kenya.ebit": "s1 p.20",
+    "FY2026.segments.ethiopia.total_revenue": "s1 p.20",
+    "FY2026.segments.ethiopia.service_revenue": "s1 p.20",
+    "FY2026.segments.ethiopia.ebitda": "s1 p.20",
+    "FY2026.segments.ethiopia.ebit": "s1 p.20",
+    "FY2026.segments.kenya.capex": "s2 p.55",
+    "FY2026.segments.ethiopia.capex": "s2 p.55",
+    "FY2026.segments.group.capex": "s2 p.55",
+    "FY2025.segments.kenya.total_revenue": "s5 p.14",
+    "FY2025.segments.kenya.service_revenue": "s5 p.14",
+    "FY2025.segments.kenya.ebitda": "s5 p.14",
+    "FY2025.segments.kenya.ebit": "s5 p.14",
+    "FY2025.segments.ethiopia.total_revenue": "s5 p.14",
+    "FY2025.segments.ethiopia.service_revenue": "s5 p.14",
+    "FY2025.segments.ethiopia.ebitda": "s5 p.14",
+    "FY2025.segments.ethiopia.ebit": "s5 p.14",
+    "FY2025.segments.kenya.capex": "s6 p.55",
+    "FY2025.segments.ethiopia.capex": "s6 p.55",
+    "FY2025.segments.group.capex": "s6 p.55",
+    "FY2024.segments.kenya.total_revenue": "s8 p.13",
+    "FY2024.segments.kenya.service_revenue": "s8 p.13",
+    "FY2024.segments.kenya.ebitda": "s8 p.13",
+    "FY2024.segments.kenya.ebit": "s8 p.13",
+    "FY2024.segments.ethiopia.total_revenue": "s8 p.13",
+    "FY2024.segments.ethiopia.service_revenue": "s8 p.13",
+    "FY2024.segments.ethiopia.ebitda": "s8 p.13",
+    "FY2024.segments.ethiopia.ebit": "s8 p.13",
+    "FY2024.segments.kenya.capex": "s9 p.46",
+    "FY2024.segments.ethiopia.capex": "s9 p.46",
+    "FY2024.segments.group.capex": "s9 p.46",
+    "FY2023.segments.kenya.total_revenue": "s11 p.12",
+    "FY2023.segments.kenya.service_revenue": "s11 p.12",
+    "FY2023.segments.kenya.ebitda": "s11 p.12",
+    "FY2023.segments.kenya.ebit": "s11 p.12",
+    "FY2023.segments.ethiopia.total_revenue": "s11 p.12",
+    "FY2023.segments.ethiopia.service_revenue": "s11 p.12",
+    "FY2023.segments.ethiopia.ebitda": "s11 p.12",
+    "FY2023.segments.ethiopia.ebit": "s11 p.12",
+    "FY2023.segments.kenya.capex": "s12 p.41",
+    "FY2023.segments.ethiopia.capex": "s12 p.41",
+    "FY2023.segments.group.capex": "s12 p.41",
+    "FY2022.segments.kenya.total_revenue": "s14 p.11",
+    "FY2022.segments.kenya.service_revenue": "s14 p.11",
+    "FY2022.segments.kenya.ebitda": "s14 p.11",
+    "FY2022.segments.kenya.ebit": "s14 p.11",
+    "FY2022.segments.ethiopia.total_revenue": "s14 p.11",
+    "FY2022.segments.ethiopia.service_revenue": "s14 p.11",
+    "FY2022.segments.ethiopia.ebitda": "s14 p.11",
+    "FY2022.segments.ethiopia.ebit": "s14 p.11",
+    "FY2022.segments.kenya.capex": "s15 p.31",
+    "FY2022.segments.ethiopia.capex": "s15 p.31",
+    "FY2022.segments.group.capex": "s15 p.31",
+    "H1FY2027.segments.kenya.total_revenue": "s17 p.19",
+    "H1FY2027.segments.kenya.service_revenue": "s17 p.19",
+    "H1FY2027.segments.kenya.ebitda": "s17 p.19",
+    "H1FY2027.segments.kenya.ebit": "s17 p.19",
+    "H1FY2027.segments.ethiopia.total_revenue": "s17 p.19",
+    "H1FY2027.segments.ethiopia.service_revenue": "s17 p.19",
+    "H1FY2027.segments.ethiopia.ebitda": "s17 p.19",
+    "H1FY2027.segments.ethiopia.ebit": "s17 p.19",
+    "H1FY2027.segments.kenya.capex": "s18 PDF p.51 (slide no. 52)",
+    "H1FY2027.segments.ethiopia.capex": "s18 PDF p.51 (slide no. 52)",
+    "H1FY2027.segments.group.capex": "s18 PDF p.51 (slide no. 52)",
+    "FY2026.other.shares_in_issue": "s4 PDF p.199 (note 13/14)",
+    "FY2025.other.shares_in_issue": "s7 PDF p.248",
+    "FY2024.other.shares_in_issue": "s10 PDF p.229",
+    "FY2023.other.shares_in_issue": "s13 PDF p.230",
+    "FY2022.other.shares_in_issue": "s16 PDF p.232",
+    "guidance.FY2027": "s1 p.7; s2 p.61",
+    "guidance.FY2027.fy2026_actual_for_reference_bn": "s2 p.61",
+    "guidance.FY2027.status_at_H1FY2027": "s18 PDF p.56 (slide no. 57)",
+    "guidance.history.FY2026_guidance_given_May_2025": "s5 p.5",
+    "guidance.history.FY2025_guidance_given_May_2024": "s8 p.4"
+  },
+  "notes": [
+    "Sign convention: costs, outflows, losses and NCI share of losses are negative, as printed in the sources. All amounts KES millions except EPS/DPS (KES per share) and guidance (KES bn).",
+    "Each year's figures are taken from the LATEST official document that presents that year (i.e. the following year's comparatives) so that restatements/reclassifications are picked up. FY2026 and H1FY2027 are from their own documents.",
+    "Restatement - FY2025 revenue mix: the FY26 booklet re-presents FY25 'Fixed Service and IoT revenue' as 17,734.4 (incl. IoT 935.7) and 'Other mobile service revenue' as 11,373.4; the FY25 booklet originally showed 'Fixed line and wholesale transit revenue' 16,798.7 and other mobile service 12,309.1. Service revenue total unchanged (371,415.4). FY2022-FY2024 'fixed_revenue' is fixed line & wholesale transit only (IoT not split out) - not comparable with FY2025+ without adjustment.",
+    "Restatement - FY2025 cash flow: FY26 booklet shows FY25 cash generated from operations 183,677.5 and net operating cash flow 137,722.8; the FY25 booklet originally showed 183,648.6 and 137,693.9. Restated figures used.",
+    "Restatement - FY2023 balance sheet: FY24 booklet/2024 Annual Report (PDF p.183) re-present 31-Mar-23 current borrowings as 45,555.4 and current payables as 70,625.1; FY23 booklet/2023 AR originally showed 43,492.3 and 72,688.2 (2,063.1 reclassified). Restated figures used.",
+    "Restatement - FY2023 finance income/costs: 2024 Annual Report shows FY23 finance income 6,686.7 and finance costs (13,773.8); 2023 Annual Report originally showed 4,075.2 and (11,162.3). Net finance cost unchanged at (7,087.1) - FX gains/losses were grossed up. Restated figures used.",
+    "Restatement - FY2022 revenue split: FY23 booklet shows FY22 handset & other revenue 14,334.0 and other income 2,636.6; FY22 booklet originally showed 16,527.3 and 443.3 (total revenue unchanged 298,077.9). Restated figures used.",
+    "IAS 29 (hyperinflation): Ethiopia was treated as hyperinflationary from FY2023 to 30 Jun 2025; FY2023-FY2025 Group figures include IAS 29 restatement and a 'hyperinflationary monetary gain' line. IAS 29 was discontinued in FY2026 but residual unwinding of previously indexed balances reduced FY26 Group profit by KES 7,584.3m (revenue +6.6, direct costs -236.5, depreciation/amortisation -7,354.4) per s1 p.28. Management's 'excl. IAS 29' figures (e.g. FY26 Group EBIT 153.9bn, net income 99.7bn) differ from reported IFRS figures (EBIT 146,321.9; owners' profit 95,608.6). Guidance is on the excl.-IAS 29 basis.",
+    "depreciation_amortisation is 'Depreciation, impairment & amortisation' incl. IRU amortisation and RoU depreciation. FY26 split (s4 PDF p.152): PPE 55,509.9; IRUs 586.3; intangibles 9,441.8; RoU 8,402.1.",
+    "share_of_associates_jv combines share of associates and share of joint venture (FY26: 219.7 + 51.3; FY25: 57.2 - 1,234.7 per s4 p.152).",
+    "FY2026 basic EPS: press release (s3) prints 2.39; the earnings booklet (s1 p.14) prints 2.40 and the annual report rounds to 2.4. 95,608.6 / 40,065.428 = 2.386, consistent with 2.39, so 2.39 is used.",
+    "FY2026 segment table (s1 p.20) prints Group profit before tax as 127,817.9, whereas the Group income statement (s1 p.14), press release and annual report give 126,817.9 (which reconciles: 146,321.9 - 19,685.0 + 271.0 - 90.0). 126,817.9 used; p.20 figure looks like a typo.",
+    "Cash & cash equivalents are 'Net cash and cash equivalents' on the balance sheet. Cash-flow-statement closing cash differs slightly (FY26: 26,989.6 vs balance sheet 26,955.3; H1FY27: 40,536.0 vs 40,484.6), presumably expected-credit-loss/presentation differences; not explained in the documents. Restricted cash (non-current and letter-of-credit) and M-PESA-related 'mobile financial deposit' are excluded.",
+    "Trade & other payables are 'Payables and accrued expenses' (current and non-current shown separately). From 1 Jul 2026 the Kenya 25-year spectrum licence renewal was recognised as an intangible asset with the obligation in payables; HY27 net-debt table (s17 p.22) shows 'Lease liabilities & licence payables' of 94,808.5 vs balance-sheet lease liabilities of 67,660.8, so roughly 27.1bn of licence payables sits within payables at 30-Sep-26. This also explains the jump in intangibles (108,165.0 -> 133,515.8).",
+    "intangible_assets includes the Ethiopia telecom licence (USD 850m) and M-PESA licence (USD 150m) (s1 p.27) but the documents opened do not give the Ethiopia licence carrying value separately; indefeasible rights of use (IRUs) are reported as a separate line and shown here separately.",
+    "Capex: cash_flow.capex_cash_total = purchase of property & equipment + acquisition of intangible assets (+ IRU acquisition in FY25) from the cash flow statement. FY2022 intangibles outflow (96,288.3) is mostly the Ethiopia licence payment. segments.*.capex are management 'capex'/'capital additions' figures excluding hyper-inflationary adjustments (investor presentations) - an accrual measure, not cash. Kenya FY25 capex is 52,111.2 in the presentation but 52,112.2 in the FY25 booklet FCF table (s5 p.16).",
+    "Segments: 'Kenya' includes Kenyan subsidiaries; 'Ethiopia' is Safaricom Telecommunications Ethiopia (consolidating Safaricom M-PESA Mobile Financial Services). Group = Kenya + Ethiopia + Vodafamily/GPE holding companies - intercompany eliminations, so segments do not sum exactly to Group. FY2022 'Kenya' = Group excluding Ethiopia; Ethiopia had no revenue in FY22 (printed '-', stored as 0.0). FY2023-FY2025 Ethiopia segment figures include IAS 29 impact. H1FY27 Ethiopia EBIT is (11,353.1) in the booklet and (11,353.3) in the presentation.",
+    "FY2023 presentation (s12 p.41) prints Ethiopia capex as '55.765.7' (typo); read as 55,765.7, which is consistent with Kenya 40,366.2 + Ethiopia = Group 96,131.8.",
+    "H1FY2027: Group finance income and finance costs are not split in the HY27 booklet/press release (only net finance cost; the split on s17 p.24 is Kenya-only: finance income 1,138.5, finance costs 6,126.8) -> null. No interim dividend declaration appears in the HY27 press release, booklet or presentation -> DPS null. Shares in issue are not restated in the interim documents -> null (40,065,428,000 at 31-Mar-26). H1FY2027 has no fair-value or hyperinflation lines -> null.",
+    "H1FY2027 accounting policy change: deferred SIM costs and connection revenue (IFRS 15); comparatives not restated as impact assessed as immaterial (s17 p.20). The HY27 balance sheet labels the current-liability line 'Mobile financial deposit' (2,420.7) where prior periods say 'Mobile financial payable' - a labelling slip; it equals the asset of the same name.",
+    "Shares in issue: 40,065,428,000 ordinary shares of KShs 0.05 each, confirmed in every annual report FY2022-FY2026 (unchanged).",
+    "Annual results booklets/presentations are condensed extracts of the audited statements; finance income/costs and FY2022 balance sheet detail come from the full annual reports."
+  ],
+  "cross_checks": {
+    "summary": "88 checks, 0 failed",
+    "failed": [],
+    "all": [
+      {
+        "check": "FY2026: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 220262.0,
+        "rhs": 220262.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: EBITDA + D&A = EBIT",
+        "lhs": 146321.9,
+        "rhs": 146321.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 126817.9,
+        "rhs": 126817.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: finance income + finance costs = net finance cost",
+        "lhs": -19685.0,
+        "rhs": -19685.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: PBT + tax = PAT",
+        "lhs": 73676.0,
+        "rhs": 73676.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: owners + NCI = PAT",
+        "lhs": 73676.0,
+        "rhs": 73676.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: service + handset/other + other income = total revenue",
+        "lhs": 427559.1,
+        "rhs": 427559.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: revenue lines sum = service revenue",
+        "lhs": 414137.4,
+        "rhs": 414137.4,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 2.4,
+        "rhs": 2.4,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: owners equity + NCI = total equity",
+        "lhs": 230921.1,
+        "rhs": 230921.1,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: total equity + total liabilities = total assets",
+        "lhs": 518045.4,
+        "rhs": 518045.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: capex components = capex total",
+        "lhs": -91824.4,
+        "rhs": -91824.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: lease principal + interest = lease total",
+        "lhs": -10529.8,
+        "rhs": -10529.8,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 74516.2,
+        "rhs": 74516.1,
+        "diff": 0.1,
+        "pass": true
+      },
+      {
+        "check": "FY2025: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 172150.9,
+        "rhs": 172150.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: EBITDA + D&A = EBIT",
+        "lhs": 104050.1,
+        "rhs": 104050.1,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 93210.5,
+        "rhs": 93210.5,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: finance income + finance costs = net finance cost",
+        "lhs": -20909.4,
+        "rhs": -20909.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: PBT + tax = PAT",
+        "lhs": 45757.2,
+        "rhs": 45757.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: owners + NCI = PAT",
+        "lhs": 45757.2,
+        "rhs": 45757.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: service + handset/other + other income = total revenue",
+        "lhs": 388688.9,
+        "rhs": 388688.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: revenue lines sum = service revenue",
+        "lhs": 371415.4,
+        "rhs": 371415.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 1.7,
+        "rhs": 1.7,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: owners equity + NCI = total equity",
+        "lhs": 224021.1,
+        "rhs": 224021.1,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: total equity + total liabilities = total assets",
+        "lhs": 515284.2,
+        "rhs": 515284.2,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: capex components = capex total",
+        "lhs": -74563.7,
+        "rhs": -74563.7,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: lease principal + interest = lease total",
+        "lhs": -11009.0,
+        "rhs": -11009.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 91306.1,
+        "rhs": 91306.2,
+        "diff": -0.1,
+        "pass": true
+      },
+      {
+        "check": "FY2024: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 163292.6,
+        "rhs": 163292.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: EBITDA + D&A = EBIT",
+        "lhs": 80344.8,
+        "rhs": 80344.8,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 84687.4,
+        "rhs": 84687.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: finance income + finance costs = net finance cost",
+        "lhs": -16641.5,
+        "rhs": -16641.5,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: PBT + tax = PAT",
+        "lhs": 42658.4,
+        "rhs": 42658.4,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: owners + NCI = PAT",
+        "lhs": 42658.4,
+        "rhs": 42658.4,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: service + handset/other + other income = total revenue",
+        "lhs": 349447.2,
+        "rhs": 349447.2,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: revenue lines sum = service revenue",
+        "lhs": 335353.1,
+        "rhs": 335353.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 1.6,
+        "rhs": 1.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: owners equity + NCI = total equity",
+        "lhs": 335747.9,
+        "rhs": 335747.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: total equity + total liabilities = total assets",
+        "lhs": 641164.3,
+        "rhs": 641164.3,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: capex components = capex total",
+        "lhs": -97628.6,
+        "rhs": -97628.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: lease principal + interest = lease total",
+        "lhs": -9640.8,
+        "rhs": -9640.8,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 93540.7,
+        "rhs": 93540.7,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 139862.4,
+        "rhs": 139862.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: EBITDA + D&A = EBIT",
+        "lhs": 84997.4,
+        "rhs": 84997.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 88345.2,
+        "rhs": 88345.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: finance income + finance costs = net finance cost",
+        "lhs": -7087.1,
+        "rhs": -7087.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: PBT + tax = PAT",
+        "lhs": 52482.8,
+        "rhs": 52482.8,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: owners + NCI = PAT",
+        "lhs": 52482.8,
+        "rhs": 52482.8,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: service + handset/other + other income = total revenue",
+        "lhs": 310904.8,
+        "rhs": 310904.8,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: revenue lines sum = service revenue",
+        "lhs": 295692.3,
+        "rhs": 295692.3,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 1.6,
+        "rhs": 1.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: owners equity + NCI = total equity",
+        "lhs": 263365.9,
+        "rhs": 263365.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: total equity + total liabilities = total assets",
+        "lhs": 509207.0,
+        "rhs": 509207.0,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: capex components = capex total",
+        "lhs": -71474.2,
+        "rhs": -71474.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: lease principal + interest = lease total",
+        "lhs": -10117.6,
+        "rhs": -10117.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 96131.9,
+        "rhs": 96131.8,
+        "diff": 0.1,
+        "pass": true
+      },
+      {
+        "check": "FY2022: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 149061.9,
+        "rhs": 149061.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: EBITDA + D&A = EBIT",
+        "lhs": 109128.6,
+        "rhs": 109128.6,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 102213.4,
+        "rhs": 102213.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: finance income + finance costs = net finance cost",
+        "lhs": -6439.2,
+        "rhs": -6439.2,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: PBT + tax = PAT",
+        "lhs": 67496.1,
+        "rhs": 67496.1,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: owners + NCI = PAT",
+        "lhs": 67496.1,
+        "rhs": 67496.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: service + handset/other + other income = total revenue",
+        "lhs": 298077.9,
+        "rhs": 298077.9,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: revenue lines sum = service revenue",
+        "lhs": 281107.3,
+        "rhs": 281107.3,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 1.7,
+        "rhs": 1.7,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: owners equity + NCI = total equity",
+        "lhs": 179700.9,
+        "rhs": 179700.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: total equity + total liabilities = total assets",
+        "lhs": 346798.6,
+        "rhs": 346798.6,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: capex components = capex total",
+        "lhs": -137346.3,
+        "rhs": -137346.3,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: lease principal + interest = lease total",
+        "lhs": -5154.3,
+        "rhs": -5154.3,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2022: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 49778.6,
+        "rhs": 49778.5,
+        "diff": 0.1,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: revenue + direct costs + ECL + opex = EBITDA",
+        "lhs": 129184.7,
+        "rhs": 129184.7,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: EBITDA + D&A = EBIT",
+        "lhs": 91141.3,
+        "rhs": 91141.3,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: EBIT + net finance + associates + FV + monetary gain = PBT",
+        "lhs": 81326.8,
+        "rhs": 81326.8,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: PBT + tax = PAT",
+        "lhs": 50351.1,
+        "rhs": 50351.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: owners + NCI = PAT",
+        "lhs": 50351.1,
+        "rhs": 50351.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: service + handset/other + other income = total revenue",
+        "lhs": 233683.2,
+        "rhs": 233683.2,
+        "diff": -0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: revenue lines sum = service revenue",
+        "lhs": 226063.0,
+        "rhs": 226062.9,
+        "diff": 0.1,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: owners profit / 40,065.428m shares ~ EPS (tol 0.005)",
+        "lhs": 1.5,
+        "rhs": 1.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: owners equity + NCI = total equity",
+        "lhs": 236320.4,
+        "rhs": 236320.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: total equity + total liabilities = total assets",
+        "lhs": 573803.1,
+        "rhs": 573803.1,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: capex components = capex total",
+        "lhs": -54783.7,
+        "rhs": -54783.7,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: lease principal + interest = lease total",
+        "lhs": -6969.9,
+        "rhs": -6969.9,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "H1FY2027: Kenya capex + Ethiopia capex = Group capex (segment)",
+        "lhs": 40273.1,
+        "rhs": 40273.0,
+        "diff": 0.1,
+        "pass": true
+      },
+      {
+        "check": "FY2022: interim + final DPS = total DPS",
+        "lhs": 1.4,
+        "rhs": 1.4,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2023: interim + final DPS = total DPS",
+        "lhs": 1.2,
+        "rhs": 1.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2024: interim + final DPS = total DPS",
+        "lhs": 1.2,
+        "rhs": 1.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2025: interim + final DPS = total DPS",
+        "lhs": 1.2,
+        "rhs": 1.2,
+        "diff": 0.0,
+        "pass": true
+      },
+      {
+        "check": "FY2026: interim + final DPS = total DPS",
+        "lhs": 2.0,
+        "rhs": 2.0,
+        "diff": 0.0,
+        "pass": true
+      }
+    ]
+  }
+}

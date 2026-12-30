@@ -1,0 +1,1029 @@
+{
+ "bridge": {
+  "associates": 7463.5,
+  "equity_value": 1295351.4810369702,
+  "ethiopia_equity_100": 0.0,
+  "ethiopia_ev_100": 53336.358229333215,
+  "ethiopia_floor_adjustment": 10158.141770666785,
+  "ethiopia_nci": 0.0,
+  "ethiopia_net_debt": 63494.5,
+  "ethiopia_scom_share": 0.0,
+  "group_ev": 1471124.3392663035,
+  "group_net_debt": 193394.5,
+  "kenya_equity": 1287887.9810369702,
+  "kenya_ev": 1417787.9810369702,
+  "kenya_net_debt": 129900.0,
+  "market_cap": 1344195.1094,
+  "rating": "HOLD",
+  "share_price": 33.55,
+  "shares_m": 40065.428,
+  "target_price": 32.33090336728638,
+  "upside": -0.03633671036404218
+ },
+ "checks": {
+  "consensus_fy27_eps": 2.94,
+  "consensus_fy27_revenue_bn": 478.52,
+  "ethiopia_ebit_fy27_bn": -13.785101000000001,
+  "ethiopia_ebit_guidance_bn": [
+   -15,
+   -12
+  ],
+  "ethiopia_ebit_in_guidance": true,
+  "group_capex_fy27_bn": 67.0,
+  "group_capex_guidance_bn": [
+   64,
+   70
+  ],
+  "group_ebit_fy27_bn": 185.206495765,
+  "group_ebit_guidance_bn": [
+   180,
+   187
+  ],
+  "group_ebit_in_guidance": true,
+  "kenya_ebit_fy27_bn": 198.991596765,
+  "kenya_ebit_guidance_bn": [
+   195,
+   199
+  ],
+  "kenya_ebit_in_guidance": true,
+  "model_fy27_eps": 2.983358840559497,
+  "model_fy27_revenue_bn": 479.656325,
+  "wacc_above_g": true
+ },
+ "comps": {
+  "bridge_adjustment": -211515.6,
+  "methods": {
+   "ev_ebitda_fy26a": {
+    "high": 26.44165288837049,
+    "label": "EV/EBITDA (trailing peers) x FY26A EBITDA",
+    "low": 22.318484654650387,
+    "metric": 220262.0,
+    "multiple": 5.45,
+    "price": 24.68243444198325
+   },
+   "ev_ebitda_fy27e": {
+    "high": 31.750642646206096,
+    "label": "EV/EBITDA (trailing peers) x FY27E EBITDA",
+    "low": 26.937397754188467,
+    "metric": 257126.28889,
+    "multiple": 5.45,
+    "price": 29.696991492278578
+   },
+   "pe_fy26a": {
+    "high": 55.7587,
+    "label": "P/E (trailing peers) x FY26A EPS - distorted, not in range",
+    "low": 25.429600000000004,
+    "metric": 2.39,
+    "multiple": 19.49,
+    "price": 46.5811
+   },
+   "pe_fy27e": {
+    "high": 37.91849086351121,
+    "label": "P/E (forward peers) x FY27E EPS",
+    "low": 28.4612433389376,
+    "metric": 2.983358840559497,
+    "multiple": 11.77,
+    "price": 35.11413355338528
+   }
+  },
+  "midpoint": 29.831186495882367,
+  "peer_medians_ex_vodacom": {
+   "ev_ebitda": 5.45,
+   "pe_forward": 11.77,
+   "pe_trailing": 19.49
+  },
+  "range": [
+   24.68243444198325,
+   35.11413355338528
+  ],
+  "scom_at_market": {
+   "dividend_yield_fy26": 0.05961251862891208,
+   "dividend_yield_fy27e": 0.07113821378383303,
+   "ev": 1555710.7094,
+   "ev_ebitda_fy26a": 7.063000923445715,
+   "ev_ebitda_fy27e": 6.05037593050449,
+   "pe_fy26a": 14.037656903765688,
+   "pe_fy27e": 11.245713906044253
+  },
+  "vodacom": {
+   "ev_ebitda": 7.05,
+   "pe_forward": 15.04,
+   "pe_fy27e_price_using_vodacom_forward": 44.869716962014834,
+   "pe_trailing": 8.51
+  }
+ },
+ "ddm": {
+  "dps": [
+   2.386687072447598,
+   2.7118414424436947,
+   3.0252782115672154,
+   3.3358359421665846,
+   3.62934219810178
+  ],
+  "g": 0.06,
+  "ke": 0.181184,
+  "periods": [
+   0.5,
+   1.5,
+   2.5,
+   3.5,
+   4.5
+  ],
+  "pv_dps": [
+   2.1960220828769352,
+   2.112457402016332,
+   1.9951310649432612,
+   1.8624869544188007,
+   1.715532375692948
+  ],
+  "pv_terminal_value": 15.005811973812753,
+  "terminal_value": 31.74596258571995,
+  "value": 24.88744185376103
+ },
+ "ddm_range": [
+  21.969857014801043,
+  28.933054917896044
+ ],
+ "ethiopia": {
+  "base": {
+   "equity_100": 0.0,
+   "ev": 53336.358229333215,
+   "exit_multiple": 5.45,
+   "flows": [
+    -839.701,
+    -3280.2273000000005,
+    426.4295490000004,
+    4797.332426249997,
+    9594.664852500002
+   ],
+   "h1_fcf": -5445.4,
+   "name": "base",
+   "nci": 0.0,
+   "net_debt": 63494.5,
+   "pv_flows": 3960.2161031952596,
+   "pv_terminal_value": 49376.14212613796,
+   "rate": 0.22019999999999998,
+   "rows": [
+    {
+     "capex": 7500.0,
+     "ebitda": 1214.8990000000001,
+     "fcf": -6285.101,
+     "revenue": 24297.98,
+     "year": "FY2027"
+    },
+    {
+     "capex": 8200.56825,
+     "ebitda": 4920.34095,
+     "fcf": -3280.2273000000005,
+     "revenue": 32802.273,
+     "year": "FY2028"
+    },
+    {
+     "capex": 9381.450078000002,
+     "ebitda": 9807.879627000002,
+     "fcf": 426.4295490000004,
+     "revenue": 42642.954900000004,
+     "year": "FY2029"
+    },
+    {
+     "capex": 10660.738725000003,
+     "ebitda": 15458.07115125,
+     "fcf": 4797.332426249997,
+     "revenue": 53303.69362500001,
+     "year": "FY2030"
+    },
+    {
+     "capex": 11513.597823,
+     "ebitda": 21108.262675500002,
+     "fcf": 9594.664852500002,
+     "revenue": 63964.43235,
+     "year": "FY2031"
+    }
+   ],
+   "scom_share": 0.0,
+   "terminal_value": 115040.03158147502
+  },
+  "bear": {
+   "equity_100": 0.0,
+   "ev": 9134.36922878723,
+   "exit_multiple": 5.02,
+   "flows": [
+    -3554.6000000000004,
+    -5640.602500000001,
+    -3722.7976500000004,
+    -1556.8062900000004,
+    871.8115223999994
+   ],
+   "h1_fcf": -5445.4,
+   "name": "bear",
+   "nci": 0.0,
+   "net_debt": 63494.5,
+   "pv_flows": -11528.335475741527,
+   "pv_terminal_value": 20662.704704528758,
+   "rate": 0.22019999999999998,
+   "rows": [
+    {
+     "capex": 9000.0,
+     "ebitda": 0.0,
+     "fcf": -9000.0,
+     "revenue": 22562.410000000003,
+     "year": "FY2027"
+    },
+    {
+     "capex": 7896.843500000002,
+     "ebitda": 2256.2410000000004,
+     "fcf": -5640.602500000001,
+     "revenue": 28203.012500000004,
+     "year": "FY2028"
+    },
+    {
+     "capex": 8460.903750000001,
+     "ebitda": 4738.106100000001,
+     "fcf": -3722.7976500000004,
+     "revenue": 33843.615000000005,
+     "year": "FY2029"
+    },
+    {
+     "capex": 8562.434595,
+     "ebitda": 7005.628305,
+     "fcf": -1556.8062900000004,
+     "revenue": 38920.157250000004,
+     "year": "FY2030"
+    },
+    {
+     "capex": 8718.115224000001,
+     "ebitda": 9589.9267464,
+     "fcf": 871.8115223999994,
+     "revenue": 43590.576120000005,
+     "year": "FY2031"
+    }
+   ],
+   "scom_share": 0.0,
+   "terminal_value": 48141.432266928
+  },
+  "bull": {
+   "equity_100": 50557.82620217017,
+   "ev": 114052.32620217017,
+   "exit_multiple": 7.05,
+   "flows": [
+    1458.6611999999996,
+    -704.6414199999999,
+    5231.9625435,
+    11748.134074949998,
+    19322.588939062498
+   ],
+   "h1_fcf": -5445.4,
+   "name": "bull",
+   "nci": 23211.09800941632,
+   "net_debt": 63494.5,
+   "pv_flows": 20502.58792315152,
+   "pv_terminal_value": 93549.73827901865,
+   "rate": 0.22019999999999998,
+   "rows": [
+    {
+     "capex": 6000.0,
+     "ebitda": 2013.2612,
+     "fcf": -3986.7388,
+     "revenue": 25165.765,
+     "year": "FY2027"
+    },
+    {
+     "capex": 7751.055619999999,
+     "ebitda": 7046.414199999999,
+     "fcf": -704.6414199999999,
+     "revenue": 35232.070999999996,
+     "year": "FY2028"
+    },
+    {
+     "capex": 9037.026211499999,
+     "ebitda": 14268.988754999998,
+     "fcf": 5231.9625435,
+     "revenue": 47563.295849999995,
+     "year": "FY2029"
+    },
+    {
+     "capex": 10511.488382849999,
+     "ebitda": 22259.622457799996,
+     "fcf": 11748.134074949998,
+     "revenue": 61832.28460499999,
+     "year": "FY2030"
+    },
+    {
+     "capex": 11593.553363437499,
+     "ebitda": 30916.142302499997,
+     "fcf": 19322.588939062498,
+     "revenue": 77290.35575624999,
+     "year": "FY2031"
+    }
+   ],
+   "scom_share": 27346.728192753846,
+   "terminal_value": 217958.80323262498
+  }
+ },
+ "ethiopia_prices": {
+  "base": 32.33090336728638,
+  "bear": 32.33090336728638,
+  "bull": 33.013455122199716,
+  "zero": 32.33090336728638
+ },
+ "ethiopia_rate": 0.22019999999999998,
+ "football_field": [
+  {
+   "high": 39.172513489304706,
+   "label": "DCF (WACC \u00b11pp, g \u00b11pp)",
+   "low": 27.661231173510924,
+   "mark": 32.33090336728638
+  },
+  {
+   "high": 33.013455122199716,
+   "label": "SOTP: Ethiopia at zero \u2192 bull",
+   "low": 32.33090336728638,
+   "mark": 32.33090336728638
+  },
+  {
+   "high": 35.11413355338528,
+   "label": "Trading comps (EV/EBITDA, fwd P/E)",
+   "low": 24.68243444198325,
+   "mark": 29.831186495882367
+  },
+  {
+   "high": 28.933054917896044,
+   "label": "Dividend discount (Ke \u00b11pp, g \u00b11pp)",
+   "low": 21.969857014801043,
+   "mark": 24.88744185376103
+  },
+  {
+   "high": 39.5,
+   "label": "52-week trading range",
+   "low": 27.4,
+   "mark": 33.55
+  },
+  {
+   "high": 53.0,
+   "label": "Published analyst targets",
+   "low": 38.25,
+   "mark": 45.21
+  }
+ ],
+ "group_pnl": [
+  {
+   "dps": 2.386687072447598,
+   "ebit": 185206.495765,
+   "ebitda": 257126.28889,
+   "eps": 2.983358840559497,
+   "ethiopia_ebit": -13785.101,
+   "ethiopia_pat": -23629.301,
+   "kenya_ebit": 198991.596765,
+   "kenya_pat": 132310.6377355,
+   "nci": -10848.2120891,
+   "net_finance": -19820.6,
+   "owners_profit": 119529.5488246,
+   "pat": 108681.3367355,
+   "revenue": 479656.32499999995,
+   "year": "FY2027"
+  },
+  {
+   "dps": 2.7118414424436947,
+   "ebit": 209311.991571,
+   "ebitda": 286639.165042875,
+   "eps": 3.389801803054618,
+   "ethiopia_ebit": -10079.65905,
+   "ethiopia_pat": -19923.85905,
+   "kenya_ebit": 219391.65062099998,
+   "kenya_pat": 146590.67543469998,
+   "nci": -9147.043689854998,
+   "net_finance": -19820.6,
+   "owners_profit": 135813.86007455498,
+   "pat": 126666.81638469998,
+   "revenue": 531419.660775,
+   "year": "FY2028"
+  },
+  {
+   "dps": 3.0252782115672154,
+   "ebit": 232847.820550785,
+   "ebitda": 315472.8037677694,
+   "eps": 3.781597764459019,
+   "ethiopia_ebit": -5192.120372999998,
+   "ethiopia_pat": -15036.320372999997,
+   "kenya_ebit": 238039.940923785,
+   "kenya_pat": 159644.47864664948,
+   "nci": -6903.174683244298,
+   "net_finance": -19820.6,
+   "owners_profit": 151511.33295689378,
+   "pat": 144608.1582736495,
+   "revenue": 583642.820635875,
+   "year": "FY2029"
+  },
+  {
+   "dps": 3.3358359421665846,
+   "ebit": 256351.00764431886,
+   "ebitda": 344047.864602577,
+   "eps": 4.169794927708231,
+   "ethiopia_ebit": 458.0711512500002,
+   "ethiopia_pat": -9386.128848749999,
+   "kenya_ebit": 255892.93649306885,
+   "kenya_pat": 172141.5755451482,
+   "nci": -4309.171754461124,
+   "net_finance": -19820.6,
+   "owners_profit": 167064.61845085933,
+   "pat": 162755.4466963982,
+   "revenue": 634878.5492910655,
+   "year": "FY2030"
+  },
+  {
+   "dps": 3.62934219810178,
+   "ebit": 278634.24004061834,
+   "ebitda": 371056.3927011633,
+   "eps": 4.536677747627225,
+   "ethiopia_ebit": 6108.262675500002,
+   "ethiopia_pat": -3735.937324499997,
+   "kenya_ebit": 272525.97736511834,
+   "kenya_pat": 183784.70415558282,
+   "nci": -1715.1688256779485,
+   "net_finance": -19820.6,
+   "owners_profit": 181763.93565676076,
+   "pat": 180048.76683108282,
+   "revenue": 683341.6536343598,
+   "year": "FY2031"
+  }
+ ],
+ "history": {
+  "FY2022": {
+   "capex_to_revenue_cash": 0.4607731737240499,
+   "capex_to_revenue_mgmt": 0.166998291386245,
+   "cash_conversion_ocf_to_ebitda": 0.7426478530060331,
+   "dividend_cover": 1.2517985611510791,
+   "ebit_margin": 0.3661076517245995,
+   "ebitda_margin": 0.5000769932960477,
+   "kenya_capex_to_revenue": 0.1319661739431202,
+   "kenya_da_to_revenue": 0.1339213675351309,
+   "kenya_ebit_margin": 0.38329611151984094,
+   "mpesa_share_of_service_revenue": 0.38309855347050753,
+   "net_debt_excl_leases": 34531.200000000004,
+   "net_debt_incl_leases": 54624.60000000001,
+   "net_debt_to_ebitda": 0.3664558146649145,
+   "opfcf_conversion": 0.6660548403045983,
+   "payout_ratio": 0.7988505747126436,
+   "revenue_growth": null,
+   "roe": 0.49938193973410505,
+   "roic": 0.3259996031161781,
+   "total_revenue": 298077.9
+  },
+  "FY2023": {
+   "capex_to_revenue_cash": 0.22989095054177355,
+   "capex_to_revenue_mgmt": 0.30920011527644475,
+   "cash_conversion_ocf_to_ebitda": 0.8304669446541745,
+   "dividend_cover": 1.2916666666666667,
+   "ebit_margin": 0.2733872233558311,
+   "ebitda_margin": 0.4498560331008077,
+   "kenya_capex_to_revenue": 0.13058347874527126,
+   "kenya_da_to_revenue": 0.14265444882890824,
+   "kenya_ebit_margin": 0.3760795906338537,
+   "mpesa_share_of_service_revenue": 0.3963315919961392,
+   "net_debt_excl_leases": 65507.299999999996,
+   "net_debt_incl_leases": 100846.19999999998,
+   "net_debt_to_ebitda": 0.7210386780149631,
+   "opfcf_conversion": 0.3126687372732056,
+   "payout_ratio": 0.7741935483870968,
+   "revenue_growth": 0.043032039611121675,
+   "roe": 0.3320018191909719,
+   "roic": 0.16336134906006686,
+   "total_revenue": 310904.8
+  },
+  "FY2024": {
+   "capex_to_revenue_cash": 0.27938011808364754,
+   "capex_to_revenue_mgmt": 0.2676819273412407,
+   "cash_conversion_ocf_to_ebitda": 0.6609215604381338,
+   "dividend_cover": 1.3083333333333333,
+   "ebit_margin": 0.22991971319272267,
+   "ebitda_margin": 0.46728833426051203,
+   "kenya_capex_to_revenue": 0.13824284269419873,
+   "kenya_da_to_revenue": 0.13753895082695608,
+   "kenya_ebit_margin": 0.4090342533426094,
+   "mpesa_share_of_service_revenue": 0.41749040041675484,
+   "net_debt_excl_leases": 85278.59999999999,
+   "net_debt_incl_leases": 140163.89999999997,
+   "net_debt_to_ebitda": 0.8583603911016173,
+   "opfcf_conversion": 0.42715897719798696,
+   "payout_ratio": 0.7643312101910827,
+   "revenue_growth": 0.12396849453594805,
+   "roe": 0.2782944575436792,
+   "roic": 0.11817601496747927,
+   "total_revenue": 349447.2
+  },
+  "FY2025": {
+   "capex_to_revenue_cash": 0.19183388051472525,
+   "capex_to_revenue_mgmt": 0.23490817463529315,
+   "cash_conversion_ocf_to_ebitda": 0.800012082423037,
+   "dividend_cover": 1.45,
+   "ebit_margin": 0.26769506409882043,
+   "ebitda_margin": 0.4429015081212764,
+   "kenya_capex_to_revenue": 0.1367041905913166,
+   "kenya_da_to_revenue": 0.12496642154393746,
+   "kenya_ebit_margin": 0.4148665466236862,
+   "mpesa_share_of_service_revenue": 0.4338301535154439,
+   "net_debt_excl_leases": 77434.7,
+   "net_debt_incl_leases": 129397.7,
+   "net_debt_to_ebitda": 0.751652765103174,
+   "opfcf_conversion": 0.46961532004770234,
+   "payout_ratio": 0.689655172413793,
+   "revenue_growth": 0.11229650716903739,
+   "roe": 0.3927999221138657,
+   "roic": 0.20608714080858176,
+   "total_revenue": 388688.9
+  },
+  "FY2026": {
+   "capex_to_revenue_cash": 0.21476422791609392,
+   "capex_to_revenue_mgmt": 0.1742825728653653,
+   "cash_conversion_ocf_to_ebitda": 0.7713895270178242,
+   "dividend_cover": 1.195,
+   "ebit_margin": 0.34222613902966864,
+   "ebitda_margin": 0.5151615297160089,
+   "kenya_capex_to_revenue": 0.13537172795197153,
+   "kenya_da_to_revenue": 0.12517150421389558,
+   "kenya_ebit_margin": 0.44238962942471166,
+   "mpesa_share_of_service_revenue": 0.4412591086919462,
+   "net_debt_excl_leases": 82299.7,
+   "net_debt_incl_leases": 139810.2,
+   "net_debt_to_ebitda": 0.6347449855172477,
+   "opfcf_conversion": 0.6616933470140106,
+   "payout_ratio": 0.8368200836820083,
+   "revenue_growth": 0.10000337030463169,
+   "roe": 0.4753458874346956,
+   "roic": 0.2762791542014391,
+   "total_revenue": 427559.1
+  }
+ },
+ "inputs": {
+  "associates": 7463.5,
+  "balance_sheet_date": "2026-09-30",
+  "beta": 0.86,
+  "buy_above": 0.15,
+  "ddm_first_period": 0.5,
+  "eth_active": "base",
+  "eth_beta": 1.0,
+  "eth_da": 15000.0,
+  "eth_h1": {
+   "capex": 5011.0,
+   "ebitda": -434.4,
+   "revenue": 11163.3
+  },
+  "eth_net_finance": -9844.199999999999,
+  "eth_ownership": 0.5409,
+  "eth_rev_fy26": 17355.7,
+  "eth_scenarios": {
+   "base": {
+    "capex_fy27": 7500.0,
+    "capex_pct": [
+     null,
+     0.25,
+     0.22,
+     0.2,
+     0.18
+    ],
+    "ebitda_margin": [
+     0.05,
+     0.15,
+     0.23,
+     0.29,
+     0.33
+    ],
+    "multiple_rule": "median",
+    "rev_growth": [
+     0.4,
+     0.35,
+     0.3,
+     0.25,
+     0.2
+    ]
+   },
+   "bear": {
+    "capex_fy27": 9000.0,
+    "capex_pct": [
+     null,
+     0.28,
+     0.25,
+     0.22,
+     0.2
+    ],
+    "ebitda_margin": [
+     0.0,
+     0.08,
+     0.14,
+     0.18,
+     0.22
+    ],
+    "multiple_rule": "min",
+    "rev_growth": [
+     0.3,
+     0.25,
+     0.2,
+     0.15,
+     0.12
+    ]
+   },
+   "bull": {
+    "capex_fy27": 6000.0,
+    "capex_pct": [
+     null,
+     0.22,
+     0.19,
+     0.17,
+     0.15
+    ],
+    "ebitda_margin": [
+     0.08,
+     0.2,
+     0.3,
+     0.36,
+     0.4
+    ],
+    "multiple_rule": "max_all",
+    "rev_growth": [
+     0.45,
+     0.4,
+     0.35,
+     0.3,
+     0.25
+    ]
+   }
+  },
+  "ethiopia_crp": 0.1166,
+  "ethiopia_net_debt": 63494.5,
+  "first_period_mid": 0.0,
+  "fy26_dps": 2.0,
+  "fy26_ebitda": 220262.0,
+  "fy26_eps": 2.39,
+  "gross_debt": 233879.1,
+  "group_net_debt": 193394.5,
+  "guidance": {
+   "basis": "KES bn; excludes IAS 29 (hyperinflation) impact",
+   "ethiopia_capex_bn": [
+    6,
+    9
+   ],
+   "ethiopia_ebit_bn": [
+    -15,
+    -12
+   ],
+   "fy2026_actual_for_reference_bn": {
+    "ethiopia_capex": 18.7,
+    "ethiopia_ebit_excl_ias29": -30.1,
+    "group_capex": 74.5,
+    "group_ebit_excl_ias29": 153.9,
+    "kenya_capex": 55.8,
+    "kenya_ebit": 182.3
+   },
+   "group_capex_bn": [
+    64,
+    70
+   ],
+   "group_ebit_bn": [
+    180,
+    187
+   ],
+   "kenya_capex_bn": [
+    58,
+    61
+   ],
+   "kenya_ebit_bn": [
+    195,
+    199
+   ],
+   "status_at_H1FY2027": "Retained ('FY27 Guidance Retained') in HY27 investor presentation"
+  },
+  "kd_pre_tax": 0.104,
+  "ke_method": "damodaran",
+  "kenya": {
+   "capex_fy27": 59500.0,
+   "capex_pct": [
+    null,
+    0.135,
+    0.135,
+    0.135,
+    0.135
+   ],
+   "da_pct": 0.125,
+   "ebit_margin": [
+    0.437,
+    0.44,
+    0.44,
+    0.44,
+    0.44
+   ],
+   "lease_pct": 0.02,
+   "nwc_pct": 0.0,
+   "rev_growth": [
+    0.105,
+    0.095,
+    0.085,
+    0.075,
+    0.065
+   ]
+  },
+  "kenya_crp": 0.0971,
+  "kenya_default_spread": 0.0637,
+  "kenya_h1": {
+   "capex": 35262.1,
+   "ebit": 101813.0,
+   "ebitda": 128937.7,
+   "revenue": 223380.6
+  },
+  "kenya_net_debt": 129900.0,
+  "kenya_net_finance": -9976.4,
+  "kenya_rev_fy26": 412089.0,
+  "mature_erp": 0.042300000000000004,
+  "nci_book": 25584.6,
+  "payout": 0.8,
+  "price_date": "2026-12-29",
+  "rf": 0.125,
+  "rock_ke": 0.2122,
+  "rock_wacc": 0.1944,
+  "sell_below": -0.1,
+  "share_price": 33.55,
+  "shares_m": 40065.428,
+  "tax_rate": 0.3,
+  "terminal_growth": 0.06,
+  "usd_sovereign_yield": 0.09919,
+  "valuation_date": "2026-12-31",
+  "week52_high": 39.5,
+  "week52_low": 27.4
+ },
+ "kenya_dcf": {
+  "discount_factors": [
+   1.0,
+   0.8917061325311612,
+   0.7653335606407621,
+   0.6568705066325179,
+   0.5637788340582016
+  ],
+  "ev": 1417787.9810369702,
+  "flows": [
+   68942.6559605,
+   138615.63380145,
+   150397.96267457324,
+   161677.80987516622,
+   172186.86751705204
+  ],
+  "g": 0.06,
+  "h1_fcff": 58664.08799999999,
+  "implied_exit_ev_ebitda": 4.961501338913122,
+  "periods": [
+   0.0,
+   0.75,
+   1.75,
+   2.75,
+   3.75
+  ],
+  "pv_flows": [
+   68942.6559605,
+   123604.41072544667,
+   115104.60828684756,
+   106201.38488393633,
+   97075.31140889763
+  ],
+  "pv_terminal_value": 906859.6097713419,
+  "rows": [
+   {
+    "capex": 59500.0,
+    "da": 56919.793125,
+    "dnwc": 0.0,
+    "ebit": 198991.596765,
+    "ebit_margin": 0.437,
+    "ebitda": 255911.38989,
+    "fcff": 127606.74396049998,
+    "growth": 0.105,
+    "lease": 9107.1669,
+    "nopat": 139294.11773549998,
+    "revenue": 455358.345,
+    "tax": 59697.4790295,
+    "year": "FY2027"
+   },
+   {
+    "capex": 67313.347349625,
+    "da": 62327.173471874994,
+    "dnwc": 0.0,
+    "ebit": 219391.65062099998,
+    "ebit_margin": 0.44,
+    "ebitda": 281718.824092875,
+    "fcff": 138615.63380145,
+    "growth": 0.095,
+    "lease": 9972.347755499999,
+    "nopat": 153574.1554347,
+    "revenue": 498617.38777499995,
+    "tax": 65817.49518629999,
+    "year": "FY2028"
+   },
+   {
+    "capex": 73034.98187434312,
+    "da": 67624.98321698437,
+    "dnwc": 0.0,
+    "ebit": 238039.940923785,
+    "ebit_margin": 0.44,
+    "ebitda": 305664.9241407694,
+    "fcff": 150397.96267457324,
+    "growth": 0.085,
+    "lease": 10819.9973147175,
+    "nopat": 166627.9586466495,
+    "revenue": 540999.865735875,
+    "tax": 71411.9822771355,
+    "year": "FY2029"
+   },
+   {
+    "capex": 78512.60551491886,
+    "da": 72696.8569582582,
+    "dnwc": 0.0,
+    "ebit": 255892.93649306885,
+    "ebit_margin": 0.44,
+    "ebitda": 328589.793451327,
+    "fcff": 161677.80987516622,
+    "growth": 0.075,
+    "lease": 11631.497113321311,
+    "nopat": 179125.0555451482,
+    "revenue": 581574.8556660656,
+    "tax": 76767.88094792065,
+    "year": "FY2030"
+   },
+   {
+    "capex": 83615.92487338858,
+    "da": 77422.15266054498,
+    "dnwc": 0.0,
+    "ebit": 272525.97736511834,
+    "ebit_margin": 0.44,
+    "ebitda": 349948.1300256633,
+    "fcff": 172186.86751705204,
+    "growth": 0.065,
+    "lease": 12387.544425687196,
+    "nopat": 190768.18415558286,
+    "revenue": 619377.2212843598,
+    "tax": 81757.79320953549,
+    "year": "FY2031"
+   }
+  ],
+  "sum_pv_flows": 510928.3712656282,
+  "terminal_value": 1736268.1156724717,
+  "tv_discount_factor": 0.5223039008696576,
+  "tv_period": 4.25,
+  "tv_share_of_ev": 0.6396299178020008,
+  "wacc": 0.1651209072611371
+ },
+ "sensitivity": {
+  "dcf_range": [
+   27.661231173510924,
+   39.172513489304706
+  ],
+  "full_grid_range": [
+   24.26579435390434,
+   50.18658072027141
+  ],
+  "g_grid": [
+   0.039999999999999994,
+   0.049999999999999996,
+   0.06,
+   0.06999999999999999,
+   0.08
+  ],
+  "margin_grid": [
+   0.42,
+   0.43,
+   0.44,
+   0.45,
+   0.46
+  ],
+  "margin_x_wacc": [
+   [
+    38.1122339979404,
+    33.97800473610707,
+    30.635489994592017,
+    27.87799628977397,
+    25.564934333793985
+   ],
+   [
+    39.15818768437636,
+    34.91433870726714,
+    31.483196680939194,
+    28.652587612735825,
+    26.2781944685291
+   ],
+   [
+    40.20414137081233,
+    35.85067267842722,
+    32.33090336728638,
+    29.427178935697683,
+    26.99145460326421
+   ],
+   [
+    41.25009505724829,
+    36.787006649587305,
+    33.17861005363356,
+    30.20177025865953,
+    27.70471473799932
+   ],
+   [
+    42.29604874368425,
+    37.723340620747386,
+    34.02631673998074,
+    30.97636158162139,
+    28.417974872734433
+   ]
+  ],
+  "wacc_x_g": [
+   [
+    34.02016214105565,
+    36.787092869942725,
+    40.20414137081233,
+    44.53093620607887,
+    50.18658072027141
+   ],
+   [
+    30.938305145437553,
+    33.16083569959916,
+    35.85067267842722,
+    39.172513489304706,
+    43.37875278044282
+   ],
+   [
+    28.35408721553737,
+    30.169771837160074,
+    32.33090336728638,
+    34.946431642009195,
+    38.17650418297174
+   ],
+   [
+    26.156671200672534,
+    27.661231173510924,
+    29.427178935697683,
+    31.529110815258896,
+    34.07299219679254
+   ],
+   [
+    24.26579435390434,
+    25.52776443017991,
+    26.99145460326421,
+    28.709432239487437,
+    30.754267335560296
+   ]
+  ],
+  "waccs": [
+   0.1451209072611371,
+   0.1551209072611371,
+   0.1651209072611371,
+   0.1751209072611371,
+   0.18512090726113709
+  ]
+ },
+ "wacc": {
+  "debt": 233879.1,
+  "equity_value_mkt": 1344195.1094,
+  "kd_after_tax": 0.07279999999999999,
+  "kd_pre_tax": 0.104,
+  "ke": 0.181184,
+  "wacc": 0.1651209072611371,
+  "wd": 0.1482053876851097,
+  "we": 0.8517946123148903
+ },
+ "wacc_alternatives": [
+  {
+   "ke": 0.161378,
+   "label": "KES 10y yield + beta x mature ERP (no country premium beyond the yield)",
+   "method": "kes_mature",
+   "target_price": 38.7349940259964,
+   "wacc": 0.14825026316962836
+  },
+  {
+   "ke": 0.181184,
+   "label": "BASE: (KES 10y yield - Kenya default spread) + beta x (mature ERP + Kenya CRP)",
+   "method": "damodaran",
+   "target_price": 32.33090336728638,
+   "wacc": 0.1651209072611371
+  },
+  {
+   "ke": 0.190102,
+   "label": "KES 10y yield + beta x (mature ERP + (Kenya CRP - default spread))",
+   "method": "kes_plus_excess_crp",
+   "target_price": 30.07770399723485,
+   "wacc": 0.17271721161376125
+  },
+  {
+   "ke": 0.18250325239494547,
+   "label": "USD build: (Kenya 2036 USD Eurobond yield - default spread) + beta x total ERP, converted to KES by the KES/USD sovereign yield ratio",
+   "method": "usd_build",
+   "target_price": 31.977103066882197,
+   "wacc": 0.16624463934343514
+  },
+  {
+   "ke": 0.24488400000000002,
+   "label": "KES 10y yield + beta x (mature ERP + full Kenya CRP) - counts country risk twice (shown, not used)",
+   "method": "full_stack",
+   "target_price": 20.983831462186252,
+   "wacc": 0.2193802240655956
+  },
+  {
+   "ke": 0.2122,
+   "label": "Rock Investment Bank's published WACC (context only)",
+   "method": "rock_ib",
+   "target_price": 25.058484402923625,
+   "wacc": 0.1944
+  }
+ ]
+}

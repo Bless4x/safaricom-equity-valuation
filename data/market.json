@@ -1,0 +1,206 @@
+{
+  "as_of": "2026-12-30",
+  "conventions": "Percentages are written as numbers in percent (12.5 = 12.5%). Each figure carries a source id (src) that points to the sources list. 'derived' marks a value computed here from sourced inputs, not quoted from a page.",
+  "share_price": {
+    "ticker": "NSE: SCOM",
+    "currency": "KES",
+    "latest_close": { "value": 33.55, "date": "2026-12-29", "src": ["m1", "m2", "m3"], "note": "Last NSE session before 2026-12-30. Unchanged from the 28 Dec close of 33.55 (m1, m3)." },
+    "recent_closes": [
+      { "date": "2026-12-15", "close": 32.90, "src": "m1" },
+      { "date": "2026-12-16", "close": 32.80, "src": "m1" },
+      { "date": "2026-12-17", "close": 32.60, "src": "m1" },
+      { "date": "2026-12-18", "close": 32.45, "src": "m1" },
+      { "date": "2026-12-21", "close": 32.50, "src": "m1" },
+      { "date": "2026-12-22", "close": 33.25, "src": "m1" },
+      { "date": "2026-12-23", "close": 33.80, "src": "m1" },
+      { "date": "2026-12-24", "close": 33.75, "src": "m1" },
+      { "date": "2026-12-28", "close": 33.55, "src": "m1" },
+      { "date": "2026-12-29", "close": 33.55, "src": "m1" }
+    ],
+    "close_near_2026_03_31": {
+      "value": null,
+      "reason": "Couldn't find an exact 31 Mar 2026 close in any source that opened. The closest data are below.",
+      "nearest_weekly_close": { "value": 28.05, "date": "week ended 2026-03-27 (SIB weekly wrap dated 2026-03-30)", "ytd_change_pct": -1.1, "src": "m5" },
+      "company_stated_market_value_2026_03_31": { "value_kes_bn": 1100, "src": "m6", "note": "Safaricom said the stock 'closed the financial year up 50.3 per cent, taking the company's market value to Ksh.1.10 trillion by 31 March 2026' (reported by Citizen Digital). Divided by 40.07bn shares, that implies about KES 27.45/share. That figure is derived and rounded, not a quoted close." }
+    },
+    "close_2026_09_30": { "value": 35.90, "previous_close_2026_09_29": 35.95, "src": "m4" },
+    "year_start_reference": { "value": 28.35, "note": "Derived: the 29 Dec close of 33.55 with YTD +18.34% (m3) implies a 2025 year-end close of about 28.35. That matches the Star's report that 'Safaricom began the year with a share price of Sh28.35' (search snippet only, not opened).", "src": "m3" },
+    "week52_high": { "value": 39.50, "as_of": "2026-12-29", "src": "m2" },
+    "week52_low": { "value": 27.40, "as_of": "2026-12-29", "src": "m2" },
+    "ytd_change_pct": { "value": 18.34, "as_of": "2026-12-29", "src": "m3" },
+    "shares_outstanding_bn": { "value": 40.07, "src": ["m2", "m7"] },
+    "market_cap_kes_bn": { "value": 1340, "as_of": "2026-12-29", "src": ["m1", "m7"], "note": "Both pages show '1.34T'. Derived check: 33.55 x 40.07bn = KES 1,344.3bn." },
+    "enterprise_value_kes_bn": { "value": 1540, "as_of": "2026-12-29", "src": "m7", "note": "StockAnalysis shows '1.54T'. Rebuild EV from financials.json for the model." },
+    "multiples": {
+      "pe_trailing": [ { "value": 12.13, "src": "m7" }, { "value": 14.06, "src": "m1" } ],
+      "pe_forward": { "value": 11.42, "src": "m7" },
+      "ev_ebitda_trailing": { "value": 5.85, "src": "m7" },
+      "dividend_yield_pct": [
+        { "value": 6.86, "basis": "annual dividend KES 2.30 / price (StockAnalysis)", "src": "m7" },
+        { "value": 6.86, "basis": "AFX page", "src": "m1" },
+        { "value": 5.96, "basis": "Kingdom Securities 'Annual Dividend Yield' (trailing yield shown as 2.53%)", "src": "m3" }
+      ],
+      "note": "The trailing P/E differs between sources (12.13 vs 14.06) because they use different earnings periods. For the comps table, compute from financials.json."
+    },
+    "dividends_fy2026": { "interim_kes": 0.85, "final_kes": 1.15, "total_kes": 2.00, "total_payout_kes_bn": 80.13, "src": "m6" }
+  },
+  "risk_free": {
+    "kenya_10y_govt_bond_yield_pct": { "value": 12.50, "date": "2026-12-29", "src": "m9", "note": "Trading Economics: 'held steady at 12.50% on December 29, 2026'. Its 12-month-ahead forecast is 11.71%. CBK publishes the domestic yield curve only as a chart image (m10), so I couldn't read a CBK figure." },
+    "kenya_tbill_91d_pct": { "value": 8.747, "auction_date": "2026-12-24", "src": "m10" },
+    "kenya_tbill_182d_pct": { "value": 8.794, "auction_date": "2026-12-24", "src": "m10" },
+    "kenya_tbill_364d_pct": { "value": 8.982, "auction_date": "2026-12-24", "src": "m10" },
+    "recent_bond_auctions": [
+      { "auction_date": "2026-12-09", "issue": "FXD1/2020/015 (re-open)", "avg_rate_pct": 12.79, "src": "m10" },
+      { "auction_date": "2026-11-18", "issue": "FXD4/2019/010 (re-open; ~2.9y remaining)", "avg_rate_pct": 11.24, "src": "m10" },
+      { "auction_date": "2026-11-18", "issue": "FXD1/2019/015 (re-open)", "avg_rate_pct": 12.62, "src": "m10" },
+      { "auction_date": "2026-11-18", "issue": "SDB1/2011/030 (re-open)", "avg_rate_pct": 13.59, "src": "m10" },
+      { "auction_date": "2026-11-04", "issue": "FXD3/2019/015", "avg_rate_pct": 12.74, "src": "m10" },
+      { "auction_date": "2026-10-09", "issue": "FXD1/2026/030 (switch)", "avg_rate_pct": 14.13, "src": "m10" }
+    ],
+    "central_bank_rate_pct": { "value": 8.75, "decision_date": "2026-12-09", "src": "m12" },
+    "kesonia_overnight_pct": { "value": 8.75, "date": "2026-12-23", "src": "m10" },
+    "kenya_usd_eurobond_yields_pct_2026_12_23": { "2028": 7.4242, "2031": 8.246, "2032": 9.036, "2033": 9.276, "2034": 9.133, "2036": 9.919, "2038": 10.022, "2039": 10.082, "2048": 9.834, "src": "m10", "note": "USD yields. Use them only for a USD-based cost of capital." },
+    "usd_kes": { "value": 130.28, "date": "2026-12-23", "src": "m10", "note": "From Table 1 of the bulletin. The bulletin's narrative text says 130.05 for the same date; the table value is used here." }
+  },
+  "erp": {
+    "source_table": "Damodaran, Country Default Spreads and Risk Premiums (ctryprem)",
+    "table_date": "2026-01-05",
+    "mature_market_erp_pct": { "value": 4.23, "src": "m14", "note": "The page does not print this number alone. It is the total ERP the table gives every Aaa country with a 0.00% CRP (e.g. Australia: CRP 0.00%, ERP 4.23%). It also equals Kenya's 13.94% minus its 9.71% CRP." },
+    "kenya": { "moodys_rating": "Caa1", "adj_default_spread_pct": 6.37, "country_risk_premium_pct": 9.71, "total_erp_pct": 13.94, "sovereign_cds_pct": 4.37, "erp_based_on_cds_pct": 10.87, "corporate_tax_rate_pct": 30.0, "src": "m14" },
+    "ethiopia": { "moodys_rating": "Caa2", "adj_default_spread_pct": 7.65, "country_risk_premium_pct": 11.66, "total_erp_pct": 15.89, "corporate_tax_rate_pct": 30.0, "src": "m14" },
+    "united_states": { "moodys_rating": "Aa1", "adj_default_spread_pct": 0.23, "country_risk_premium_pct": 0.23, "total_erp_pct": 4.46, "src": "m14" },
+    "note": "The page said 'Last updated: January 5, 2026' when fetched on 2026-12-30. I saw no mid-2026 update on that page. Rock Investment Bank (July 2026, m17) used a Kenya ERP of 14.26%, also attributed to Damodaran; it probably comes from a different table date. Not reconciled."
+  },
+  "beta": {
+    "published_estimates": [
+      { "value": 0.86, "type": "Bloomberg adjusted beta", "index": "NSE 20", "window": "1-year weekly returns", "published": "2026-07 (Rock Investment Bank initiation of coverage)", "src": "m17" }
+    ],
+    "not_available": [
+      { "provider": "StockAnalysis", "reason": "Shows 'Beta (5Y): n/a' for NASE:SCOM (2026-12-29)", "src": "m7" },
+      { "provider": "MyStocks", "reason": "Shows 'BETA: -'", "src": "m2" }
+    ],
+    "peer_betas_5y_stockanalysis": { "MTN Group": 0.82, "Vodacom Group": 0.28, "Airtel Africa": 0.57, "MTN Nigeria": 0.48, "src": ["m19", "m20", "m21", "m22"], "note": "Each is measured against that stock's home market. For a bottom-up beta, unlever these with financials from each company." },
+    "note": "A search result snippet mentioned a StockAnalysis 5Y beta of 0.59 for SCOM, but the live page showed n/a, so it is not used."
+  },
+  "cost_of_debt": {
+    "safaricom_green_note_2025": { "coupon_pct": 10.40, "type": "fixed, senior unsecured green note, Tranche 1 of Domestic Medium Term Note Programme", "tenor_years": 5, "tranche_target_kes_bn": 15, "greenshoe_kes_bn": 5, "announced": "2025-11-25", "nse_listing": "2025-12-16", "src": "m18", "note": "Rock Investment Bank (m17) also cites 'Safaricom's most recent five-year medium-term note of 10.40%'. Search snippets (not opened) say the tranche raised KES 20bn after taking up the greenshoe, and that the programme is up to KES 40bn (m24 confirms 'up to Kenya Shillings Forty Billion')." },
+    "broker_after_tax_cost_of_debt_pct": { "value": 9.38, "basis": "Rock Investment Bank: 'effective borrowing cost disclosed in the FY2025 annual report'", "src": "m17" },
+    "bank_loan_rates": { "value": null, "reason": "No disclosed interest rates on Safaricom's bank borrowings were found online. Take them from the borrowings note in the FY2026 annual report (financials.json / annual report)." },
+    "kenya_avg_commercial_bank_lending_rate_pct": { "value": 14.3, "month": "2026-11", "src": "m12" }
+  },
+  "tax_rates": {
+    "kenya_corporate_pct": { "value": 30.0, "src": ["m15", "m14"], "note": "PwC (last reviewed 17 Jul 2026): 'The CIT rate for resident companies ... is 30%.'" },
+    "ethiopia_corporate_pct": { "value": 30.0, "src": ["m16", "m14"], "note": "PwC (last reviewed 21 Dec 2026): 'Corporate income tax (CIT) is applicable at the rate of 30% on adjusted business income.'" }
+  },
+  "macro": {
+    "kenya_cpi_yoy_pct": { "value": 7.6, "month": "2026-11", "core_pct": 4.6, "non_core_pct": 15.5, "prior_month_pct": 7.3, "src": ["m11", "m12"], "note": "The December 2026 CPI print had not been published by 2026-12-30." },
+    "kenya_inflation_target": { "value": "5.0 +/- 2.5% (2.5%-7.5%)", "src": "m12", "note": "m12 says November inflation was 'marginally above the upper bound of the target range' but does not print the band. The 5.0+/-2.5 band comes from earlier CBK statements seen only in search snippets." },
+    "kenya_real_gdp_growth_pct": {
+      "cbk": { "2025_actual": 4.6, "2026_proj": 5.0, "2027_proj": 5.3, "h1_2026_avg": 5.1, "src": "m12" },
+      "imf_weo_oct_2026": { "2025": 4.6, "2026": 4.5, "2027": 4.7, "2028": 4.9, "2029": 5.0, "2030": 5.0, "2031": 5.0, "src": "m13" }
+    },
+    "kenya_cpi_inflation_avg_pct_imf_weo_oct_2026": { "2025": 4.1, "2026": 6.0, "2027": 5.0, "2028": 5.3, "2029": 5.2, "2030": 5.0, "2031": 5.0, "src": "m13" },
+    "ethiopia_real_gdp_growth_pct_imf_weo_oct_2026": { "2025": 9.2, "2026": 9.2, "2027": 7.8, "2028": 8.2, "2029": 8.2, "2030": 8.0, "2031": 7.7, "src": "m13" },
+    "ethiopia_cpi_inflation_avg_pct_imf_weo_oct_2026": { "2025": 16.0, "2026": 11.7, "2027": 12.3, "2028": 9.2, "2029": 7.8, "2030": 6.8, "2031": 6.7, "src": "m13" },
+    "terminal_growth_reference": { "note": "Kenya's long-run IMF projections (2031): real GDP growth 5.0% and inflation 5.0%, so about 10% nominal. A KES terminal growth rate for a mature telco is usually set well below nominal GDP. Rock Investment Bank used 5.0% (m17). This is a modelling choice, not a sourced number.", "src": ["m13", "m17"] }
+  },
+  "peers": [
+    {
+      "name": "MTN Group", "ticker": "JSE: MTN", "currency": "ZAR",
+      "price": 224.71, "price_quote": "22,471 ZAc", "price_date": "2026-12-29",
+      "market_cap_bn": 411.91, "enterprise_value_bn": 549.10,
+      "ev_ebitda": 5.02, "ev_ebitda_basis": "trailing",
+      "pe_trailing": 23.33, "pe_forward": 11.77,
+      "dividend_yield_pct": 2.23, "beta_5y": 0.82,
+      "src": "m19"
+    },
+    {
+      "name": "Vodacom Group", "ticker": "JSE: VOD", "currency": "ZAR",
+      "price": 196.27, "price_quote": "19,627 ZAc", "price_date": "2026-12-29",
+      "market_cap_bn": 379.15, "enterprise_value_bn": 534.76,
+      "ev_ebitda": 7.05, "ev_ebitda_basis": "trailing",
+      "pe_trailing": 8.51, "pe_forward": 15.04,
+      "dividend_yield_pct": 3.87, "beta_5y": 0.28,
+      "src": "m20",
+      "note": "Trailing P/E (8.51) is far below forward (15.04). Trailing earnings probably include a one-off gain; check before using. Vodacom is Safaricom's parent shareholder, so this peer is not independent. Check its exact stake in the Safaricom annual report; it was not verified here."
+    },
+    {
+      "name": "Airtel Africa", "ticker": "LSE: AAF", "currency": "GBP",
+      "price": 3.01, "price_quote": "301.00 GBX", "price_date": "2026-12-29",
+      "market_cap_bn": 10.92, "enterprise_value_bn": 15.54,
+      "ev_ebitda": 5.77, "ev_ebitda_basis": "trailing",
+      "pe_trailing": 19.49, "pe_forward": 12.71,
+      "dividend_yield_pct": 1.89, "beta_5y": 0.57,
+      "src": "m21",
+      "note": "Reports in USD. StockAnalysis shows market cap in GBP; the EV currency was not labelled on the page."
+    },
+    {
+      "name": "MTN Nigeria", "ticker": "NGX: MTNN", "currency": "NGN",
+      "price": 775.00, "price_date": "2026-12-29",
+      "market_cap_bn": 16240, "enterprise_value_bn": 18320,
+      "ev_ebitda": 5.45, "ev_ebitda_basis": "trailing (page label 'EV/EBITDA')",
+      "pe_trailing": 10.64, "pe_forward": 9.54,
+      "dividend_yield_pct": 3.36, "beta_5y": 0.48,
+      "src": "m22"
+    },
+    {
+      "name": "Safaricom (for reference)", "ticker": "NSE: SCOM", "currency": "KES",
+      "price": 33.55, "price_date": "2026-12-29",
+      "market_cap_bn": 1340, "enterprise_value_bn": 1540,
+      "ev_ebitda": 5.85, "ev_ebitda_basis": "trailing",
+      "pe_trailing": 12.13, "pe_forward": 11.42,
+      "dividend_yield_pct": 6.86, "beta_5y": null,
+      "src": ["m1", "m7"]
+    }
+  ],
+  "analyst_targets": [
+    {
+      "broker": "Rock Investment Bank", "date": "2026-07 (initiation of coverage)",
+      "recommendation": "Strong Buy", "target_price_kes": 38.25, "horizon": "12 months",
+      "reference_price_kes": 32.00, "reference_price_date": "2026-06-18", "implied_upside_pct": 19.53,
+      "method": "Hybrid sum-of-the-parts (FCFF DCF for telecom + M-PESA), WACC 19.44%, terminal g 5.0%",
+      "wacc_inputs": { "risk_free_pct": 13.63, "risk_free_basis": "5-year harmonic average of Kenya 10Y yield", "beta": 0.86, "kenya_erp_pct": 14.26, "capm_cost_of_equity_pct": 25.84, "avg_cost_of_equity_pct": 21.22, "after_tax_cost_of_debt_pct": 9.38, "debt_weight_pct": 15, "equity_weight_pct": 85 },
+      "src": "m17"
+    },
+    {
+      "broker": "Consensus (S&P Global via StockAnalysis), 6 analysts", "date": "page viewed 2026-12-30 (ratings chart covers Jul-Dec 2026)",
+      "recommendation": "Strong Buy", "target_price_kes": 45.21, "median_kes": 44.00, "low_kes": 39.00, "high_kes": 53.00,
+      "fy2027_consensus": { "revenue_kes_bn": 478.52, "eps_kes": 2.94 },
+      "src": "m8"
+    }
+  ],
+  "sources": [
+    { "id": "m1", "title": "AFX - Safaricom Plc (NSE:SCOM) stock quote and 10-day price history", "url": "https://afx.kwayisi.org/nse/scom.html", "accessed": "2026-12-30" },
+    { "id": "m2", "title": "MyStocks Kenya - Safaricom (SCOM) mobile quote", "url": "https://live.mystocks.co.ke/m/stock=SCOM", "accessed": "2026-12-30" },
+    { "id": "m3", "title": "Kingdom Securities - Daily Market Wrap, 29 December 2026 (PDF)", "url": "https://kingdomsecurities.co.ke/wp-content/uploads/2026/12/Daily-Market-Wrap-29-Dec-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m4", "title": "Kingdom Securities - Daily Market Wrap, 30 September 2026 (PDF)", "url": "https://kingdomsecurities.co.ke/wp-content/uploads/2026/09/Daily-Market-Wrap-30-Sep-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m5", "title": "Standard Investment Bank - Kenya Weekly Market Wrap, 30 March 2026 (PDF)", "url": "https://sib.co.ke/reports/wp-content/uploads/2026/03/Kenya-Weekly-Market-Wrap-30-March-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m6", "title": "Citizen Digital - Safaricom announces record Ksh.80.13B shareholder payout for FY2026 (31 Jul 2026)", "url": "https://citizen.digital/article/safaricom-announces-record-ksh8013b-shareholder-payout-for-fy2026-n387494", "accessed": "2026-12-30" },
+    { "id": "m7", "title": "StockAnalysis - Safaricom (NASE:SCOM) statistics", "url": "https://stockanalysis.com/quote/nase/SCOM/statistics", "accessed": "2026-12-30" },
+    { "id": "m8", "title": "StockAnalysis - Safaricom (NASE:SCOM) forecast & price targets", "url": "https://stockanalysis.com/quote/nase/SCOM/forecast/", "accessed": "2026-12-30" },
+    { "id": "m9", "title": "Trading Economics - Kenya 10Y government bond yield", "url": "https://tradingeconomics.com/kenya/government-bond-yield", "accessed": "2026-12-30" },
+    { "id": "m10", "title": "Central Bank of Kenya - Weekly Bulletin, 24 December 2026 (PDF)", "url": "https://www.centralbank.go.ke/wp-content/uploads/documents/Weekly-CBK-Bulletin-24-December-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m11", "title": "Central Bank of Kenya - Weekly Bulletin, 4 December 2026 (PDF)", "url": "https://centralbank.go.ke/wp-content/uploads/documents/Weekly-CBK-Bulletin-4-December-2026-3.pdf", "accessed": "2026-12-30" },
+    { "id": "m12", "title": "Central Bank of Kenya - MPC Press Release, meeting of 9 December 2026 (PDF)", "url": "https://centralbank.go.ke/wp-content/uploads/post/MPC-Press-Release-Meeting-of-December-9-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m13", "title": "IMF DataMapper API - World Economic Outlook (October 2026): NGDP_RPCH and PCPIPCH for KEN, ETH", "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/KEN/ETH", "accessed": "2026-12-30", "note": "GDP series fetched from https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/KEN. Dataset label 'World Economic Outlook (October 2026)', last-modified 2026-10-08." },
+    { "id": "m14", "title": "Aswath Damodaran - Country Default Spreads and Risk Premiums (last updated January 5, 2026)", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html", "accessed": "2026-12-30" },
+    { "id": "m15", "title": "PwC Worldwide Tax Summaries - Kenya, Corporate - Taxes on corporate income (last reviewed 17 July 2026)", "url": "https://taxsummaries.pwc.com/kenya/corporate/taxes-on-corporate-income", "accessed": "2026-12-30" },
+    { "id": "m16", "title": "PwC Worldwide Tax Summaries - Ethiopia, Corporate - Taxes on corporate income (last reviewed 21 December 2026)", "url": "https://taxsummaries.pwc.com/ethiopia/corporate/taxes-on-corporate-income", "accessed": "2026-12-30" },
+    { "id": "m17", "title": "Rock Investment Bank - Safaricom PLC Initiation of Coverage, July 2026 (PDF)", "url": "https://rib.co.ke/wp-content/uploads/2026/07/RIB-SCOM-IOC-July-2026.pdf", "accessed": "2026-12-30" },
+    { "id": "m18", "title": "Business Today - Safaricom launches Ksh15B green bond (25 Nov 2025)", "url": "https://businesstoday.co.ke/safaricom-launches-ksh15b-green-bond/", "accessed": "2026-12-30" },
+    { "id": "m19", "title": "StockAnalysis - MTN Group (JSE:MTN) statistics", "url": "https://stockanalysis.com/quote/jse/MTN/statistics/", "accessed": "2026-12-30" },
+    { "id": "m20", "title": "StockAnalysis - Vodacom Group (JSE:VOD) statistics", "url": "https://stockanalysis.com/quote/jse/VOD/statistics/", "accessed": "2026-12-30" },
+    { "id": "m21", "title": "StockAnalysis - Airtel Africa (LON:AAF) statistics", "url": "https://stockanalysis.com/quote/lon/AAF/statistics/", "accessed": "2026-12-30" },
+    { "id": "m22", "title": "StockAnalysis - MTN Nigeria (NGX:MTNN) statistics", "url": "https://stockanalysis.com/quote/ngx/MTNN/statistics/", "accessed": "2026-12-30" },
+    { "id": "m24", "title": "The Star - Safaricom to raise Sh40bn corporate bond (20 Nov 2025)", "url": "https://www.the-star.co.ke/news/2025-11-20-safaricom-to-raise-sh40bn-corporate-bond", "accessed": "2026-12-30" }
+  ],
+  "notes": [
+    "All figures come from pages opened on 2026-12-30. Search-engine summaries were used only to find pages, never as sources. Where a figure appeared only in a search snippet, it is labelled as such and not used as a value.",
+    "Couldn't fetch african-markets.com (403), MarketScreener (empty or timed out), Google Finance (bot check), worldgovernmentbonds.com (timeout), or Pergamon/Kestrel/SIB research pages (timeout or no Safaricom coverage). That is why AFX, MyStocks, Kingdom Securities and StockAnalysis are used.",
+    "31 Mar 2026 close: no exact daily close found. Use the 27 Mar weekly close (28.05) or Safaricom's stated KES 1.10tn market value. For a FY-end-dated valuation, check the NSE daily price list for 31 Mar 2026.",
+    "Risk-free choice: the spot 10Y KES yield is 12.50% (29 Dec 2026). Recent 15-year re-opens priced at about 12.6-12.8%. The 91-day bill is 8.75%. Rock Investment Bank used a 13.63% normalised 10Y average.",
+    "Avoid double-counting country risk: a KES risk-free rate (12.5%) already prices in Kenya sovereign default risk. Adding Damodaran's full Kenya CRP (9.71%) on top of a KES risk-free rate overstates the cost of equity. The usual options are (a) KES Rf + mature ERP 4.23% (+ optionally CRP minus default spread, i.e. 9.71% - 6.37%), or (b) a USD build (US Rf + 13.94% total ERP) converted to KES with an inflation differential. This is a methodology flag, not a sourced figure.",
+    "StockAnalysis peer multiples are computed by that site from its own data and are not company-reported. Its EV/EBITDA uses trailing EBITDA. For forward EV/EBITDA you'd need consensus EBITDA, which wasn't freely available.",
+    "Vodacom is a related party (Safaricom's parent shareholder). A TechCabal headline seen only in search results says a Dec 2025 share sale gave Vodafone majority control; not verified. Treat Vodacom as a related-party comparable."
+  ]
+}

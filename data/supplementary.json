@@ -1,0 +1,68 @@
+{
+  "description": "Extra figures read from Safaricom's own documents, needed for the sum-of-the-parts (ownership of Ethiopia, Kenya vs Group net debt, Kenya-only finance cost). Source ids refer to financials.json 'sources'. Units: KES m unless stated.",
+  "as_of": "2026-12-30",
+  "ethiopia_ownership": {
+    "safaricom_effective_interest_pct": {
+      "30-Sep-2026": 54.09,
+      "31-Mar-2026": 54.17,
+      "src": "s17 p.27 (f. Safaricom Ethiopia Shareholding Status); s4 PDF p.216 (note 23a)"
+    },
+    "nci_pct_30-Sep-2026": {
+      "value": 45.91,
+      "breakdown": { "Vodacom": 6.01, "Sumitomo": 23.56, "BII": 9.52, "IFC": 6.82 },
+      "src": "s17 p.27"
+    },
+    "catch_up_rights": {
+      "pre_contribution_interest_pct": 51.67,
+      "text": "During FY2026 Safaricom made capital contributions the other GPE shareholders did not match, so its interest rose from 51.67% to 54.17%. Under the shareholders' agreement the non-participating shareholders keep the right to buy 'catch-up' shares from the Group later to restore their original proportions.",
+      "src": "s4 PDF p.216 (note 23a)"
+    },
+    "nci_is_ethiopia_only": {
+      "text": "The NCI table in note 23(a) lists only the GPE/STE minority holders (Vodacom, Sumitomo, BII, IFC). Kenyan subsidiaries are wholly owned for valuation purposes.",
+      "src": "s4 PDF p.217"
+    }
+  },
+  "net_debt_30-Sep-2026": {
+    "group_net_debt": { "value": 193394.5, "src": "s17 p.22 (e. Net Debt)" },
+    "group_lease_liabilities_and_licence_payables": { "value": 94808.5, "src": "s17 p.22", "note": "Includes the Kenya 25-year spectrum licence payable recognised from 1 July 2026." },
+    "group_borrowings_total": { "value": 139070.6, "src": "s17 p.22 (short-term 45,645.0 + long-term 93,425.6)" },
+    "group_cash": { "value": 40484.6, "src": "s17 p.22" },
+    "kenya_net_debt_bn": { "value": 129.9, "src": "s18 PDF p.50 (slide 51, 'Group Net Debt'), Kenya column H1 FY27", "note": "Includes lease liabilities and licence payables (s18 slide 41 footnote). Printed to KES 0.1bn." },
+    "kenya_total_borrowings_bn": { "value": 76.5, "src": "s18 PDF p.50 (slide 51)" },
+    "group_net_debt_bn_presentation": { "value": 193.4, "src": "s18 PDF p.50 (slide 51)" },
+    "ethiopia_and_other_net_debt": { "value": 63494.5, "derived": "193,394.5 - 129,900.0", "note": "Group minus Kenya. Covers Safaricom Ethiopia (STE) plus the GPE / Vodafamily holding companies." }
+  },
+  "ethiopia_funding_30-Sep-2026_usd_m": {
+    "equity": 2368, "local_currency_debt": 163, "foreign_currency_debt": 311, "total_funding": 2842, "deferred_vendor_payables": 40, "safaricom_plc_contribution": 1265,
+    "src": "s17 p.27 (e. Funding of Safaricom Ethiopia)"
+  },
+  "kenya_h1fy27": {
+    "finance_income": { "value": 1138.5, "src": "s17 p.24 (d. Finance Income & Cost)" },
+    "finance_costs": { "value": -6126.8, "src": "s17 p.24" },
+    "net_finance_cost": { "value": -4988.2, "src": "s17 p.24", "note": "Printed -4,988.2; 1,138.5 - 6,126.8 = -4,988.3 (rounding in the source)." },
+    "free_cash_flow_table": {
+      "ebitda": 128937.7, "net_working_capital_changes": -3462.4, "rou_assets_and_lease_liabilities_movement": -4442.5,
+      "capital_additions": -35262.1, "operating_free_cash_flow": 85307.0, "net_interest_paid": -2153.9, "net_taxation_paid": -30197.0, "free_cash_flow": 52956.1,
+      "src": "s17 p.24 (c. Free cash flow, Kenya)"
+    },
+    "profit_after_tax_excl_minority": { "kenya": 66270.7, "ethiopia_attributable": -8798.1, "group": 58154.2, "src": "s18 PDF p.51 (slide 52)" },
+    "yoy_growth_pct": { "kenya_service_revenue": 11.3, "kenya_total_revenue": 12.5, "kenya_ebitda": 13.3, "kenya_ebit": 13.7, "kenya_capex": 3.2, "ethiopia_service_revenue": 71.6, "ethiopia_total_revenue": 74.2, "src": "s18 PDF p.51 (slide 52)" }
+  },
+  "ias29_h1fy27_impact": { "value": -3424.0, "src": "s17 p.27 (g. Unwinding impact of IAS 29)", "note": "Mostly extra depreciation/amortisation in Ethiopia. Non-cash." },
+  "borrowing_rates_fy2026": {
+    "company_kenya_bank_facilities_avg_pct": { "value": 10.6, "src": "s4 PDF p.201 (note 16 Borrowings)" },
+    "ste_ethiopia_facilities_avg_pct": { "value": 11.6, "src": "s4 PDF p.201 (note 16)" },
+    "green_mtn_coupon_pct": { "value": 10.40, "text": "KShs 20.0bn Green MTN, fixed 10.40%, matures December 2030", "src": "s4 PDF p.201 (note 16)" }
+  },
+  "ethiopia_fy2026_summary": {
+    "revenue": 17355.7, "ebitda": -15352.5, "depreciation_amortisation": -22358.2, "loss_after_tax": -47148.4,
+    "equity_attributable_to_parent": 31850.8, "non_controlling_interest": 29786.3,
+    "src": "s4 PDF p.218-219 (Vodafamily Ethiopia Holding Limited consolidated summarised financial information)",
+    "note": "Read from a table whose PDF text layer is out of order; the column totals reconcile (31,850.8 + 29,786.3 + 72,196.0 = 133,833.1)."
+  },
+  "parental_guarantees": {
+    "text": "Safaricom has issued parental guarantees to STE's network vendors (Huawei, Nokia) for equipment supplied on up to 24 months' credit.",
+    "src": "s4 PDF p.241 (note 32 xi)"
+  },
+  "ethiopia_management_target": { "text": "'Reach EBITDA break-even' listed as an Ethiopia priority", "src": "s18 PDF p.55" }
+}

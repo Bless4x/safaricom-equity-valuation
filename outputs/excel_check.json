@@ -1,0 +1,60 @@
+{
+ "compared": 851,
+ "failures": [],
+ "max_abs_diff_by_group": {
+  "hist": 0.0,
+  "wacc_alt": 7.105427357601002e-15,
+  "wacc": 2.7755575615628914e-17,
+  "ethiopia_rate": 0.0,
+  "eth": 9.094947017729282e-13,
+  "kenya": 1.4551915228366852e-11,
+  "pnl": 0.0,
+  "dcf": 4.656612873077393e-10,
+  "bridge": 2.3283064365386963e-10,
+  "eth_price": 7.105427357601002e-15,
+  "comps": 0.0,
+  "sens": 2.1316282072803006e-14,
+  "ddm": 7.105427357601002e-15,
+  "ff": 1.4210854715202004e-14,
+  "ratio": 1.4551915228366852e-11,
+  "headline": 2.3283064365386963e-10
+ },
+ "headline": {
+  "wacc.ke": {
+   "cell": "WACC!B14",
+   "python": 0.181184,
+   "excel": 0.18118399999999998
+  },
+  "ethiopia_rate": {
+   "cell": "WACC!B24",
+   "python": 0.22019999999999998,
+   "excel": 0.22019999999999998
+  },
+  "bridge.upside": {
+   "cell": "DCF!C33",
+   "python": -0.03633671036404218,
+   "excel": -0.03633671036404196
+  },
+  "bridge.rating": {
+   "cell": "DCF!C34",
+   "python": "HOLD",
+   "excel": "HOLD"
+  },
+  "headline.wacc": {
+   "cell": "WACC!B20",
+   "python": 0.1651209072611371,
+   "excel": 0.16512090726113707
+  },
+  "headline.target_price": {
+   "cell": "DCF!C31",
+   "python": 32.33090336728638,
+   "excel": 32.33090336728639
+  },
+  "headline.kenya_ev": {
+   "cell": "DCF!C15",
+   "python": 1417787.9810369702,
+   "excel": 1417787.9810369704
+  }
+ },
+ "passed": true
+}
